@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:frozen_ocean",
+    "minecraft:frozen_river",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_beach",
+    "minecraft:snowy_taiga",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:grove",
+    "minecraft:snowy_slopes",
+    "minecraft:jagged_peaks",
+    "minecraft:frozen_peaks",
+    "minecraft:deep_frozen_ocean",
+    "minecraft:ice_spikes",
+    {
+      "required": false,
+      "id": "#c:is_snowy"
+    },
+    {
+      "required": false,
+      "id": "#c:is_icy"
+    },
+    {
+      "required": false,
+      "id": "eternal_starlight:starlight_permafrost_forest"
+    },
+    {
+      "required": false,
+      "id": "eternal_starlight:starlight_dense_forest"
+    },
+    {
+      "required": false,
+      "id": "eternal_starlight:starlight_forest"
+    }
+  ]
+}

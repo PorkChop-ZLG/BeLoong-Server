@@ -1,0 +1,43 @@
+{
+  "parent": "dragonsurvival:tundra/tundra_food",
+  "criteria": {
+    "be_human": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "dragonsurvival:dragon_predicate",
+                "dragon_species": "dragonsurvival:tundra_dragon_human"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "dragonsurvival:be_dragon"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "dragonsurvival.advancement.tundra/be_human.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "dragonsurvival:ice_dragon_altar"
+    },
+    "title": {
+      "translate": "dragonsurvival.advancement.tundra/be_human"
+    }
+  },
+  "requirements": [
+    [
+      "be_human"
+    ]
+  ],
+  "rewards": {
+    "experience": 120
+  },
+  "sends_telemetry_event": true
+}

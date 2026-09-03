@@ -1,0 +1,124 @@
+{
+  "actions": [
+    {
+      "target_selection": {
+        "applied_effects": {
+          "entity_effect": [
+            {
+              "effect_type": "dragonsurvival:modifier",
+              "modifiers": [
+                {
+                  "base": {
+                    "id": "dragonsurvival:become_bigger",
+                    "is_hidden": true,
+                    "should_remove_automatically": true
+                  },
+                  "modifiers": [
+                    {
+                      "amount": {
+                        "type": "minecraft:linear",
+                        "base": 0.25,
+                        "per_level_above_first": 0.25
+                      },
+                      "attribute": "minecraft:generic.scale",
+                      "operation": "add_multiplied_total"
+                    },
+                    {
+                      "amount": {
+                        "type": "minecraft:linear",
+                        "base": 0.125,
+                        "per_level_above_first": 0.125
+                      },
+                      "attribute": "minecraft:player.block_interaction_range",
+                      "operation": "add_multiplied_total"
+                    },
+                    {
+                      "amount": {
+                        "type": "minecraft:linear",
+                        "base": 0.125,
+                        "per_level_above_first": 0.125
+                      },
+                      "attribute": "minecraft:player.entity_interaction_range",
+                      "operation": "add_multiplied_total"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "targeting_mode": "allies_and_self"
+        },
+        "target_type": "dragonsurvival:self"
+      },
+      "trigger_rate": 1.0
+    }
+  ],
+  "activation": {
+    "activation_type": "dragonsurvival:passive"
+  },
+  "icon": {
+    "texture_entries": [
+      {
+        "from_level": 0,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_0"
+      },
+      {
+        "from_level": 1,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 2,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 3,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 4,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 5,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 6,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 7,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 8,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 9,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 10,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 11,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      },
+      {
+        "from_level": 12,
+        "texture_resource": "dragonsurvival:abilities/beloong/become_bigger_1"
+      }
+    ]
+  },
+  "upgrade": {
+    "experience_cost": {
+      "type": "minecraft:linear",
+      "base": 1.0,
+      "per_level_above_first": 1.0
+    },
+    "maximum_level": 12,
+    "upgrade_type": "dragonsurvival:experience_points"
+  }
+}

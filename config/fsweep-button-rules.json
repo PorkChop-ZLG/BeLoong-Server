@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "only_chest",
+      "type": "menu_rule",
+      "matchType": "menu_id",
+      "matchValue": "minecraft:generic_9x3",
+      "button": "show",
+      "hotkey": "show",
+      "priority": 100,
+      "enabled": true,
+      "note": "Only used in Chest Menu"
+    },
+    {
+      "id": "sophisticatedstorage",
+      "type": "screen_rule",
+      "matchType": "screen_class",
+      "matchValue": "net.p3pp3rf1y.sophisticatedstorage.client.gui.*",
+      "button": "hide",
+      "hotkey": "hide",
+      "priority": 300,
+      "enabled": true,
+      "note": "Hide Sophisticated Storage screens by default"
+    },
+    {
+      "id": "curios",
+      "type": "screen_rule",
+      "matchType": "screen_class",
+      "matchValue": "top.theillusivec4.curios.client.gui.*",
+      "button": "hide",
+      "hotkey": "hide",
+      "priority": 300,
+      "enabled": true,
+      "note": "Hide Curios screens by default"
+    },
+    {
+      "id": "waystones",
+      "type": "screen_rule",
+      "matchType": "screen_class",
+      "matchValue": "net.blay09.mods.waystones.client.gui.screen.*",
+      "button": "hide",
+      "hotkey": "hide",
+      "priority": 300,
+      "enabled": true,
+      "note": "Hide Waystones screens by default"
+    },
+    {
+      "id": "irons_spellbooks",
+      "type": "screen_rule",
+      "matchType": "screen_class",
+      "matchValue": "io.redspace.ironsspellbooks.gui.*",
+      "button": "hide",
+      "hotkey": "hide",
+      "priority": 300,
+      "enabled": true,
+      "note": "Hide Irons Spellbooks screens by default"
+    },
+    {
+      "id": "dragonsurvival",
+      "type": "screen_rule",
+      "matchType": "screen_class",
+      "matchValue": "by.dragonsurvivalteam.dragonsurvival.client.gui.screens.*",
+      "button": "hide",
+      "hotkey": "hide",
+      "priority": 300,
+      "enabled": true,
+      "note": "Hide Dragon Survival screens by default"
+    }
+  ]
+}

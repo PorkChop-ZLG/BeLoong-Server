@@ -1,0 +1,284 @@
+{
+  "actions": [
+    {
+      "target_selection": {
+        "applied_effects": {
+          "entity_effect": [
+            {
+              "effect_type": "dragonsurvival:smelting",
+              "progress": {
+                "type": "minecraft:lookup",
+                "fallback": {
+                  "type": "minecraft:linear",
+                  "base": 40.0,
+                  "per_level_above_first": 40.0
+                },
+                "values": [
+                  16,
+                  32,
+                  64,
+                  128,
+                  256,
+                  512
+                ]
+              }
+            }
+          ],
+          "targeting_mode": "items"
+        },
+        "range_multiplier": 2.0,
+        "target_type": "dragonsurvival:dragon_breath"
+      },
+      "trigger_rate": 1.0
+    },
+    {
+      "target_selection": {
+        "applied_effects": {
+          "block_effect": [
+            {
+              "effect_type": "dragonsurvival:block_break",
+              "probability": 1.0,
+              "valid_blocks": {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "minecraft:snow",
+                  "minecraft:short_grass"
+                ]
+              }
+            },
+            {
+              "effect_type": "dragonsurvival:block_break",
+              "probability": 1.0,
+              "valid_blocks": {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "minecraft:snow_block",
+                  "minecraft:powder_snow"
+                ]
+              }
+            },
+            {
+              "effect_type": "dragonsurvival:conversion",
+              "probability": 1.0,
+              "conversion_data": [
+                {
+                  "blocks_to": [
+                    {
+                      "state": {
+                        "Name": "minecraft:water"
+                      },
+                      "weight": 1
+                    }
+                  ],
+                  "from_predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:ice",
+                      "minecraft:packed_ice",
+                      "minecraft:blue_ice",
+                      "biomeswevegone:black_ice",
+                      "biomeswevegone:packed_black_ice",
+                      "biomeswevegone:borealis_ice",
+                      "biomeswevegone:packed_borealis_ice",
+                      "biomeswevegone:borealis_ice",
+                      "biomeswevegone:packed_borealis_ice"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "range_multiplier": 1.0,
+        "target_type": "dragonsurvival:dragon_breath"
+      },
+      "trigger_rate": 1.0
+    },
+    {
+      "target_selection": {
+        "applied_effects": {
+          "entity_effect": [
+            {
+              "effect_type": "dragonsurvival:breath_particles",
+              "main_particle": {
+                "type": "dragonsurvival:fire",
+                "duration": 24.0,
+                "swirls": true
+              },
+              "secondary_particle": {
+                "type": "dragonsurvival:fire",
+                "duration": 50.0,
+                "swirls": true
+              },
+              "speed_per_growth": 0.02,
+              "spread": 0.04
+            }
+          ],
+          "targeting_mode": "all"
+        },
+        "target_type": "dragonsurvival:self"
+      },
+      "trigger_rate": 1.0
+    },
+    {
+      "trigger_rate": 1.0,
+      "target_selection": {
+        "target_type": "dragonsurvival:self",
+        "applied_effects": {
+          "targeting_mode": "allies_and_self",
+          "entity_effect": [
+            {
+              "effect_type": "dragonsurvival:modifier",
+              "modifiers": [
+                {
+                  "base": {
+                    "id": "furnace_heat_forge_speed",
+                    "duration": 60,
+                    "is_hidden": true,
+                    "should_remove_automatically": true
+                  },
+                  "modifiers": [
+                    {
+                      "attribute": "iceandfire:generic.dragon_forge_speed",
+                      "amount": {
+                        "type": "minecraft:lookup",
+                        "fallback": {
+                          "type": "minecraft:linear",
+                          "base": 10,
+                          "per_level_above_first": 10
+                        },
+                        "values": [
+                          10.0,
+                          20.0,
+                          30.0,
+                          60.0,
+                          80.0,
+                          100.0
+                        ]
+                      },
+                      "operation": "add_value"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "activation": {
+    "activation_type": "dragonsurvival:channeled",
+    "animations": {
+      "looping": {
+        "animation_key": "breath",
+        "layer": "BREATH",
+        "locks_neck": false,
+        "locks_tail": false,
+        "transition_length": 5
+      },
+      "start_and_charging": {
+        "animation_key": "spell_charge",
+        "layer": "BREATH",
+        "locks_neck": false,
+        "locks_tail": false,
+        "transition_length": 5
+      }
+    },
+    "cast_time": 20.0,
+    "continuous_mana_cost": {
+      "type": "ticking",
+      "amount": {
+        "type": "minecraft:linear",
+        "base": 0.05,
+        "per_level_above_first": 0.05
+      }
+    },
+    "cooldown": 20.0,
+    "sound": {
+      "end": "dragonsurvival:fire_breath_end",
+      "looping": "dragonsurvival:fire_breath_loop",
+      "start": "dragonsurvival:fire_breath_start"
+    }
+  },
+  "icon": {
+    "texture_entries": [
+      {
+        "from_level": 0,
+        "texture_resource": "dragonsurvival:abilities/cave/furnace_heat_0"
+      },
+      {
+        "from_level": 1,
+        "texture_resource": "dragonsurvival:abilities/cave/furnace_heat_1"
+      },
+      {
+        "from_level": 2,
+        "texture_resource": "dragonsurvival:abilities/cave/furnace_heat_2"
+      },
+      {
+        "from_level": 3,
+        "texture_resource": "dragonsurvival:abilities/cave/furnace_heat_3"
+      },
+      {
+        "from_level": 4,
+        "texture_resource": "dragonsurvival:abilities/cave/furnace_heat_3"
+      },
+      {
+        "from_level": 5,
+        "texture_resource": "dragonsurvival:abilities/cave/furnace_heat_3"
+      },
+      {
+        "from_level": 6,
+        "texture_resource": "dragonsurvival:abilities/cave/furnace_heat_3"
+      }
+    ]
+  },
+  "usage_blocked": {
+    "condition": "minecraft:any_of",
+    "terms": [
+      {
+        "condition": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "type_specific": {
+            "type": "dragonsurvival:custom_predicates",
+            "eye_in_fluid": "minecraft:water",
+            "weather_predicate": {}
+          }
+        }
+      },
+      {
+        "condition": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "type_specific": {
+            "type": "dragonsurvival:custom_predicates",
+            "weather_predicate": {
+              "is_raining_or_snowing": true
+            }
+          }
+        }
+      }
+    ]
+  },
+  "upgrade": {
+    "upgrade_type": "dragonsurvival:dragon_growth",
+    "maximum_level": 6,
+    "growth_requirement": {
+      "type": "minecraft:lookup",
+      "fallback": {
+        "type": "minecraft:linear",
+        "base": 50.0,
+        "per_level_above_first": 50.0
+      },
+      "values": [
+        20.0,
+        50.0,
+        100.0,
+        150.0,
+        200.0,
+        250.0
+      ]
+    }
+  }
+}

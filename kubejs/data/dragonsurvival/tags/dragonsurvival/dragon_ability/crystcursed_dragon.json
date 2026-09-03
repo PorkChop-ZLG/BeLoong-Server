@@ -1,0 +1,31 @@
+{
+    "values": [
+        "dragonsurvival:crystcursed_volley",
+        "dragonsurvival:crystcursed_path",
+        "dragonsurvival:crystcursed_missile",
+        "dragonsurvival:crystcursed_revenge",
+        "dragonsurvival:crystcursed_rain",
+        "dragonsurvival:crystcursed_laser",
+        "dragonsurvival:crystal_budding",
+        "dragonsurvival:crystcursed_mana_infusion",
+        "dragonsurvival:crystcursed_magic_setting",
+
+        "dragonsurvival:crystcursed_magic",
+        "dragonsurvival:source_preservation",
+        "dragonsurvival:crystcursed_armor",
+        "dragonsurvival:shattering_impact",
+        
+        "dragonsurvival:innate_resistance",
+        "dragonsurvival:crystcursed_claws_and_teeth",
+        "dragonsurvival:symbiotic_crystal_rest",
+        "dragonsurvival:crystcursed_wings",
+        "dragonsurvival:crystcursed_spin",
+
+        "crystcursed_dragon:key_trigger/on_key_pressed/key-mouse-right",
+        "crystcursed_dragon:key_trigger/on_key_released/key-mouse-right",
+        "crystcursed_dragon:key_trigger/on_key_pressed/key-mouse-left",
+
+		"dragonsurvival:become_bigger",
+		"dragonsurvival:become_smaller"
+    ]
+}

@@ -1,0 +1,94 @@
+{
+  "icon": "dragonsurvival:penalties/aether/bathophobia",
+  "condition": {
+    "condition": "minecraft:inverted",
+    "term": {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "flags": {
+              "is_on_ground": false
+            }
+          }
+        },
+        {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "effects": {
+              "beloong:serene": {}
+            }
+          }
+        },
+        {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "effects": {
+              "beloong:growth_acceleration": {}
+            }
+          }
+        },
+        {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "effects": {
+              "dragonsurvival:source_of_magic": {}
+            }
+          }
+        }
+      ]
+    }
+  },
+  "effect": {
+    "penalty_type": "dragonsurvival:mob_effect",
+    "potion": {
+      "effects": "beloong:mana_loss",
+      "amplifier": 0,
+      "duration": 200,
+      "effect_particles": false,
+      "show_icon": true
+    }
+  },
+  "trigger": {
+    "penalty_trigger": "dragonsurvival:supply",
+    "display_like_hunger_bar": false,
+    "supply_type": "dragonsurvival:asphyxia_supply",
+    "attribute": "dragonsurvival:penalty_resistance_time",
+    "trigger_rate": 40,
+    "reduction_rate": 1.0,
+    "regeneration_rate": 0.01,
+    "recovery_items": [
+      {
+        "item_predicates": [
+          {
+            "items": "ds_aether_addon:aether_dragon_treat"
+          }
+        ],
+        "percent_restored": 1
+      },
+      {
+        "item_predicates": [
+          {
+            "items": "ds_aether_addon:morning_tea",
+            "count": 1
+          }
+        ],
+        "percent_restored": 0.5
+      },
+      {
+        "item_predicates": [
+          {
+            "items": "ds_aether_addon:dim_sum",
+            "count": 1
+          }
+        ],
+        "percent_restored": 0.5
+      }
+    ]
+  }
+}

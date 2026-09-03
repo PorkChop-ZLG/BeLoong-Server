@@ -1,0 +1,23 @@
+{
+  "values": [
+    "dragonsurvival:nether_breath",
+    "dragonsurvival:fire_ball",
+    "dragonsurvival:furnace_heat",
+    "dragonsurvival:lava_vision",
+    "dragonsurvival:sturdy_skin",
+    "dragonsurvival:friendly_fire",
+    "dragonsurvival:iss_fire3",
+    "dragonsurvival:iss_fire4",
+    "dragonsurvival:cave_magic",
+    "dragonsurvival:cave_athletics",
+    "dragonsurvival:contrast_shower",
+    "dragonsurvival:burn",
+    "dragonsurvival:fire_immunity",
+    "dragonsurvival:lava_swimming",
+    "dragonsurvival:cave_claws_and_teeth",
+    "dragonsurvival:cave_wings",
+    "dragonsurvival:cave_spin",
+		"dragonsurvival:become_bigger",
+		"dragonsurvival:become_smaller"
+  ]
+}

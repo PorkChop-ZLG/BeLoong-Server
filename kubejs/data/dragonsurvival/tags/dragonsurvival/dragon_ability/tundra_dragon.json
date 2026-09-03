@@ -1,0 +1,23 @@
+{
+  "values": [
+    "dragonsurvival:frigid_breath",
+    "dragonsurvival:shatter",
+    "dragonsurvival:icicle",
+    "dragonsurvival:be_tundra_human",
+    "dragonsurvival:precise_hearing",
+    "dragonsurvival:blizzard",
+    "dragonsurvival:iss_ice3",
+    "dragonsurvival:iss_ice4",
+    "dragonsurvival:tundra_magic",
+    "dragonsurvival:tundra_athletics",
+    "dragonsurvival:thick_ice",
+    "dragonsurvival:snowdrift",
+    "dragonsurvival:ice_immunity",
+    "dragonsurvival:snow_sense",
+    "dragonsurvival:tundra_claws_and_teeth",
+    "dragonsurvival:tundra_wings",
+    "dragonsurvival:tundra_spin",
+		"dragonsurvival:become_bigger",
+		"dragonsurvival:become_smaller"
+  ]
+}

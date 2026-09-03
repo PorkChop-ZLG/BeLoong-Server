@@ -1,0 +1,39 @@
+{
+  "parent": "astral_dragon:astral/dimensional_explorer",
+  "criteria": {
+    "singularity_kill": {
+      "conditions": {
+        "killing_blow": {
+          "tags": [
+            {
+              "expected": true,
+              "id": "dragonsurvival:is_singularity"
+            }
+          ]
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "astral_dragon.advancement.astral/singularity_kill.desc"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:end_crystal"
+    },
+    "title": {
+      "translate": "astral_dragon.advancement.astral/singularity_kill"
+    }
+  },
+  "requirements": [
+    [
+      "singularity_kill"
+    ]
+  ],
+  "rewards": {
+    "experience": 120
+  },
+  "sends_telemetry_event": true
+}

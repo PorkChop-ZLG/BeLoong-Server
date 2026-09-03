@@ -1,0 +1,410 @@
+{
+  "actions": [
+	{
+      "target_selection": {
+        "target_type": "dragonsurvival:area",
+        "applied_effects": {
+          "entity_effect": [{
+            "effect_type": "dragonsurvival:damage",
+            "damage_type": "dragonsurvival:shatter",
+            "amount": {
+              "type": "minecraft:lookup",
+              "fallback": {
+                "type": "minecraft:linear",
+                "base": 10,
+                "per_level_above_first": 10
+              },
+              "values": [
+                20.0,
+                50.0,
+                100.0,
+                200.0,
+                500.0,
+                1000.0
+              ]
+            }
+          }],
+          "target_conditions": {
+            "condition": "minecraft:all_of",
+            "terms": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "type_specific": {
+                    "type": "dragonsurvival:entity_check_predicate",
+                    "check_for": "living_entity"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "effects": {
+                    "tundradragon:frostbite": {}
+                  }
+                }
+              }
+            ]
+          },
+          "targeting_mode": "non_allies"
+        },
+        "radius": {
+          "type": "minecraft:linear",
+          "base": 15,
+          "per_level_above_first": 5
+        }
+      },
+      "trigger_rate": 0
+    },
+	{
+      "target_selection": {
+        "target_type": "dragonsurvival:area",
+        "applied_effects": {
+          "entity_effect": [            
+			{
+              "effect_type": "dragonsurvival:run_function",
+              "function": "icedragon:shattercharge"
+            }
+			],
+			
+          "target_conditions": {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "type": "minecraft:marker"
+                }
+              },
+              {
+                "condition": "minecraft:all_of",
+            "terms": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "type_specific": {
+                    "type": "dragonsurvival:entity_check_predicate",
+                    "check_for": "living_entity"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "effects": {
+                    "tundradragon:frostbite": {}
+                  }
+                }
+              }
+            ]
+              }
+            ]
+          },
+			"targeting_mode": "non_allies"
+        },
+        "radius": {
+          "type": "minecraft:linear",
+          "base": 12,
+          "per_level_above_first": 4
+        }
+      },
+		"trigger_point": "charging",
+		"trigger_rate": 2
+    },
+	{
+      "target_selection": {
+        "target_type": "dragonsurvival:area",
+        "applied_effects": {
+          "entity_effect": [
+		  {
+            "effect_type": "dragonsurvival:particle",
+            "particle_data": {
+              "particle": {
+                "type": "minecraft:snowflake"
+              },
+              "horizontal_position": {
+                "type": "entity_position"
+              },
+              "vertical_position": {
+                "type": "entity_position"
+              },
+              "horizontal_velocity": {"base": 0},
+              "vertical_velocity": {"base": 2.0},
+              "speed": 0.3
+            },
+            "particle_count": 20
+          },
+		  {
+            "effect_type": "dragonsurvival:particle",
+            "particle_data": {
+              "particle": {
+                "type": "minecraft:cloud"
+              },
+              "horizontal_position": {
+                "type": "entity_position"
+              },
+              "vertical_position": {
+                "type": "entity_position"
+              },
+              "horizontal_velocity": {"base": 1.0},
+              "vertical_velocity": {"base": 1.0},
+              "speed": 0.02
+            },
+            "particle_count": 16
+          },
+		  {
+            "effect_type": "dragonsurvival:particle",
+            "particle_data": {
+              "particle": {
+                "type": "minecraft:bubble_pop"
+              },
+              "horizontal_position": {
+                "type": "entity_position"
+              },
+              "vertical_position": {
+                "type": "entity_position"
+              },
+              "horizontal_velocity": {"base": 1.0},
+              "vertical_velocity": {"base": 2.0},
+              "speed": 0.05
+            },
+            "particle_count": 10
+          }
+		  ],
+          "target_conditions": {
+            "condition": "minecraft:all_of",
+            "terms": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "type_specific": {
+                    "type": "dragonsurvival:entity_check_predicate",
+                    "check_for": "living_entity"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "effects": {
+                    "tundradragon:frostbite": {}
+                  }
+                }
+              }
+            ]
+          },
+          "targeting_mode": "non_allies"
+        },
+        "radius": {
+          "type": "minecraft:linear",
+          "base": 12,
+          "per_level_above_first": 4
+        }
+      },
+      "trigger_rate": 0
+    },
+    {
+      "target_selection": {
+        "target_type": "dragonsurvival:area",
+        "applied_effects": {
+          "entity_effect": [
+            {
+              "effect_type": "dragonsurvival:run_function",
+              "function": "icedragon:clearchilled"
+            }
+          ],
+          "target_conditions": {
+            "condition": "minecraft:all_of",
+            "terms": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "type_specific": {
+                    "type": "dragonsurvival:entity_check_predicate",
+                    "check_for": "living_entity"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "effects": {
+                    "tundradragon:frostbite": {}
+                  }
+                }
+              }
+            ]
+          },
+          "targeting_mode": "non_allies"
+        },
+        "radius": {
+          "type": "minecraft:linear",
+          "base": 12,
+          "per_level_above_first": 4
+        }
+      },
+      "trigger_rate": 0
+    },
+	{
+      "target_selection": {
+        "target_type": "dragonsurvival:area",
+        "applied_effects": {
+          "entity_effect": [
+			{
+            "effect_type": "dragonsurvival:run_function",
+            "function": "icedragon:shattericicles"
+          }
+		  ],
+          "target_conditions": {
+            "condition": "minecraft:all_of",
+            "terms": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "type": "dragonsurvival:generic_arrow_entity"
+                }
+              }
+            ]
+          },
+          "targeting_mode": "all"
+        },
+        "radius": {
+          "type": "minecraft:linear",
+          "base": 12,
+          "per_level_above_first": 4
+        }
+      },
+      "trigger_rate": 0
+    },
+	{
+      "target_selection": {
+        "target_type": "dragonsurvival:area",
+        "applied_effects": {
+          "entity_effect": [
+			{
+            "effect_type": "dragonsurvival:run_function",
+            "function": "icedragon:killiciclemarkers"
+			},
+            {
+              "effect_type": "dragonsurvival:projectile",
+              "number_of_projectiles": 25.0,
+              "projectile_data": "dragonsurvival:ice_shard",
+              "speed": 0.8,
+              "projectile_spread": 8.0,
+              "target_direction": {
+                "direction": "looking_at"
+              }
+            }
+		  ],
+          "target_conditions": {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:marker",
+              "nbt": "{Tags:[\"shatterable\"]}"
+            }
+          },
+          "targeting_mode": "all"
+        },
+        "radius": {
+          "type": "minecraft:linear",
+          "base": 12,
+          "per_level_above_first": 4
+        }
+      },
+      "trigger_rate": 0
+    }
+  ],
+  "activation": {
+    "activation_type": "dragonsurvival:simple",
+    "animations": {
+      "start_and_charging": {
+        "animation_key": "spell_charge",
+        "layer": "BREATH",
+        "locks_neck": false,
+        "locks_tail": false,
+        "transition_length": 5
+      }
+    },
+    "cast_time": {
+      "type": "minecraft:linear",
+      "base": 20,
+      "per_level_above_first": 10
+    },
+    "cooldown": {
+      "type": "minecraft:linear",
+      "base": 200,
+      "per_level_above_first": -40
+    },
+    "initial_mana_cost": {
+      "type": "minecraft:linear",
+      "base": 1,
+      "per_level_above_first": 1
+    },
+    "sound": {
+      "end": "minecraft:block.glass.break"
+    }
+  },
+  "icon": {
+    "texture_entries": [
+      {
+        "from_level": 0,
+        "texture_resource": "dragonsurvival:abilities/tundra/shatter_0"
+      },
+      {
+        "from_level": 1,
+        "texture_resource": "dragonsurvival:abilities/tundra/shatter_1"
+      },
+      {
+        "from_level": 2,
+        "texture_resource": "dragonsurvival:abilities/tundra/shatter_2"
+      },
+      {
+        "from_level": 3,
+        "texture_resource": "dragonsurvival:abilities/tundra/shatter_3"
+      },
+      {
+        "from_level": 4,
+        "texture_resource": "dragonsurvival:abilities/tundra/shatter_4"
+      },
+      {
+        "from_level": 5,
+        "texture_resource": "dragonsurvival:abilities/tundra/shatter_4"
+      },
+      {
+        "from_level": 6,
+        "texture_resource": "dragonsurvival:abilities/tundra/shatter_4"
+      }
+    ]
+  },
+  "upgrade": {
+    "upgrade_type": "dragonsurvival:dragon_growth",
+    "maximum_level": 6,
+    "growth_requirement": {
+      "type": "minecraft:lookup",
+      "fallback": {
+        "type": "minecraft:linear",
+        "base": 50.0,
+        "per_level_above_first": 50.0
+      },
+      "values": [
+        20.0,
+        50.0,
+        100.0,
+        150.0,
+        200.0,
+        250.0
+      ]
+    }
+  }
+}

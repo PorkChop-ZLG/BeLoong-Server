@@ -1,0 +1,1357 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "curios_collection"
+	group: "6B7CC0230CA6913F"
+	id: "43E849014FFC7520"
+	images: [
+		{
+			height: 3.0d
+			image: "minecraft:textures/gui/sprites/container/slot.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:textures/gui/sprites/container/slot.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:textures/gui/sprites/container/slot.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:textures/gui/sprites/container/slot.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:textures/gui/sprites/container/slot.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:textures/gui/sprites/container/slot.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:textures/gui/sprites/container/slot.png"
+			order: 10
+			rotation: 0.0d
+			width: 3.0d
+			x: 18.0d
+			y: -3.0d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:textures/gui/sprites/container/slot.png"
+			order: 11
+			rotation: 0.0d
+			width: 3.0d
+			x: 21.0d
+			y: -3.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			id: "54A9EA09DB80D187"
+			rewards: [{
+				id: "2AC4240F601BB237"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "31B163073FCB8C73"
+					item: { count: 1, id: "artifacts:night_vision_goggles" }
+					type: "item"
+				}
+				{
+					id: "7B590A5AC026B6D7"
+					item: { count: 1, id: "artifacts:villager_hat" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0B21BEEF0BACA869"
+			rewards: [{
+				id: "3017CF90991E1D27"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "61A6F92768709F11"
+					item: { count: 1, id: "artifacts:superstitious_hat" }
+					type: "item"
+				}
+				{
+					id: "015A7BE83D887A0D"
+					item: { count: 1, id: "artifacts:novelty_drinking_hat" }
+					type: "item"
+				}
+				{
+					id: "2C421F00ACDB45A4"
+					item: { count: 1, id: "artifacts:plastic_drinking_hat" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "2F3416393FD59904"
+			rewards: [{
+				id: "50DE12DD7F371FE9"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "243BD1F709BDC7FE"
+				item: { count: 1, id: "artifacts:snorkel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "1B49BF139BC95806"
+			rewards: [{
+				id: "24A00B24C6A34C3E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "2436E58C8B88F0AC"
+					item: { count: 1, id: "artifacts:cowboy_hat" }
+					type: "item"
+				}
+				{
+					id: "3C1BEBDB6238455C"
+					item: { count: 1, id: "artifacts:anglers_hat" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			id: "16B32CB0D55A9718"
+			rewards: [{
+				id: "778265C9689DCB5B"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0B2F324C1576B509"
+					item: { count: 1, id: "artifacts:charm_of_shrinking" }
+					type: "item"
+				}
+				{
+					id: "18B645C305460A45"
+					item: { count: 1, id: "irons_spellbooks:concentration_amulet" }
+					type: "item"
+				}
+				{
+					id: "3579C49C7ABEC4D3"
+					item: { count: 1, id: "darkdoppelganger:elder_necklace" }
+					type: "item"
+				}
+				{
+					id: "4B01420ED3F8A478"
+					item: { count: 1, id: "cataclysm:vitality_ankh" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "145D2D48D83B6D72"
+			rewards: [{
+				id: "70E4D7B97ED2A4E4"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "616DAE6B177A9A98"
+					item: { count: 1, id: "artifacts:lucky_scarf" }
+					type: "item"
+				}
+				{
+					id: "52C1E76C4DB77307"
+					item: { count: 1, id: "darkdoppelganger:summons_necklace" }
+					type: "item"
+				}
+				{
+					id: "68A3DB081D75FC22"
+					item: { count: 1, id: "artifacts:shock_pendant" }
+					type: "item"
+				}
+				{
+					id: "316DFFFA3AB9D5C8"
+					item: { count: 1, id: "artifacts:flame_pendant" }
+					type: "item"
+				}
+				{
+					id: "67ADF31D56E0B1CB"
+					item: { count: 1, id: "irons_spellbooks:amethyst_resonance_charm" }
+					type: "item"
+				}
+				{
+					id: "73271C0E414C70C4"
+					item: { count: 1, id: "cataclysm:berserker_soul_amulet" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "7C41D5EB11A83677"
+			rewards: [{
+				id: "4B2A737166E57303"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					id: "6F9A28988DD85391"
+					item: { count: 1, id: "artifacts:thorn_pendant" }
+					type: "item"
+				}
+				{
+					id: "0554BA9C7AFABA63"
+					item: { count: 1, id: "irons_spellbooks:conjurers_talisman" }
+					type: "item"
+				}
+				{
+					id: "66A1680094228BD3"
+					item: { count: 1, id: "irons_spellbooks:heavy_chain_necklace" }
+					type: "item"
+				}
+				{
+					id: "372A523E8BFB49A6"
+					item: { count: 1, id: "artifacts:panic_necklace" }
+					type: "item"
+				}
+				{
+					id: "4F2620FBDABA889F"
+					item: { count: 1, id: "artifacts:cross_necklace" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			id: "386CC89DE12CDBE2"
+			rewards: [{
+				id: "07109517F1BFAD20"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "47C55EAB2509CF00"
+					item: { count: 1, id: "artifacts:charm_of_sinking" }
+					type: "item"
+				}
+				{
+					id: "7E51A745AD602959"
+					item: { count: 1, id: "artifacts:scarf_of_invisibility" }
+					type: "item"
+				}
+				{
+					id: "49FF764F2CC3846C"
+					item: { count: 1, id: "irons_spellbooks:teleportation_amulet" }
+					type: "item"
+				}
+				{
+					id: "45941CA5C980F7C8"
+					item: { count: 1, id: "gametechbcs_spellbooks:amulet_of_spectral_shift" }
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			id: "3E9235C058186DC1"
+			rewards: [{
+				id: "76950E501279BC8A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "6D258739F529F51C"
+					item: { count: 1, id: "cataclysm:blazing_grips" }
+					type: "item"
+				}
+				{
+					id: "5E3ECCD9D52B7A1D"
+					item: { count: 1, id: "artifacts:power_glove" }
+					type: "item"
+				}
+				{
+					id: "5DDDABC0E50C0A0E"
+					item: { count: 1, id: "artifacts:vampiric_glove" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "41DB497093B18B47"
+			rewards: [{
+				id: "0845C1E7C5667A74"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4962A21ED3134E9E"
+					item: { count: 1, id: "artifacts:withered_bracelet" }
+					type: "item"
+				}
+				{
+					id: "3732BFCD5A07EC8F"
+					item: { count: 1, id: "artifacts:feral_claws" }
+					type: "item"
+				}
+				{
+					id: "6B6610093F737C8C"
+					item: { count: 1, id: "artifacts:pocket_piston" }
+					type: "item"
+				}
+				{
+					id: "4C5F5FE932740116"
+					item: { count: 1, id: "artifacts:fire_gauntlet" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			id: "4F9732AC25D1D1CA"
+			rewards: [{
+				id: "7953222AE0B1707C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					id: "1B38EC983DED841F"
+					item: { count: 1, id: "artifacts:digging_claws" }
+					type: "item"
+				}
+				{
+					id: "5F3BAFDE87BC0A68"
+					item: { count: 1, id: "artifacts:golden_hook" }
+					type: "item"
+				}
+				{
+					id: "62FEA1E9B649F842"
+					item: { count: 1, id: "artifacts:pickaxe_heater" }
+					type: "item"
+				}
+				{
+					id: "6E7787845204FC57"
+					item: { count: 1, id: "cataclysm:chitin_claw" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			id: "61DA1759088CDA4D"
+			rewards: [{
+				id: "58CD6022C7E135A7"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "1A30694B117779E7"
+					item: { count: 1, id: "cataclysm:sticky_gloves" }
+					type: "item"
+				}
+				{
+					id: "7D9A549EF82E26F1"
+					item: { count: 1, id: "artifacts:onion_ring" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			id: "5D56B0917C5223A6"
+			rewards: [{
+				id: "685A64450FCA1970"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "2B7A17E5C96A9CB1"
+					item: { components: { "irons_spellbooks:spell_container": { data: [{ id: "darkdoppelganger:doppel_portal", index: 0, level: 1, locked: 1b }], maxSpells: 1, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "darkdoppelganger:doppelganger_ring" }
+					type: "item"
+				}
+				{
+					id: "0CC6C10F3E42157A"
+					item: { count: 1, id: "irons_spellbooks:affinity_ring" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			id: "217D19EC778156E9"
+			rewards: [{
+				id: "16311BDF3641DA17"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3A950D0126C8A996"
+					item: { count: 1, id: "irons_spellbooks:betrayer_signet" }
+					type: "item"
+				}
+				{
+					id: "0927CAA3C436E8EB"
+					item: { count: 1, id: "irons_spellbooks:visibility_ring" }
+					type: "item"
+				}
+				{
+					id: "7EBF7DE63FA26F83"
+					item: { count: 1, id: "irons_spellbooks:poisonward_ring" }
+					type: "item"
+				}
+				{
+					id: "50B726AD5930FF3E"
+					item: { count: 1, id: "irons_spellbooks:frostward_ring" }
+					type: "item"
+				}
+				{
+					id: "1EE8A436051B0CBB"
+					item: { count: 1, id: "irons_spellbooks:fireward_ring" }
+					type: "item"
+				}
+				{
+					id: "1BB9D04FA19A3FC4"
+					item: { count: 1, id: "iss_magicfromtheeast:soulward_ring" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			id: "7FC498B5DDFD8500"
+			rewards: [{
+				id: "2989F841EFA5C0A8"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					id: "7160EDE8E755919B"
+					item: { count: 1, id: "alshanex_familiars:statue_curio" }
+					type: "item"
+				}
+				{
+					id: "0A2C45DD712D2FB3"
+					item: { count: 1, id: "alshanex_familiars:invisibility_curio" }
+					type: "item"
+				}
+				{
+					id: "7855549DC234466C"
+					item: { count: 1, id: "alshanex_familiars:evasion_curio" }
+					type: "item"
+				}
+				{
+					id: "3EFCAB09237CCB1B"
+					item: { count: 1, id: "alshanex_familiars:healing_curio" }
+					type: "item"
+				}
+				{
+					id: "29F71C8A0DD386B2"
+					item: { count: 1, id: "irons_spellbooks:invisibility_ring" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			id: "61ACAF91D4015A4E"
+			rewards: [{
+				id: "46DC7500368FFB74"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "7133665A2D6DAA4F"
+					item: { count: 1, id: "irons_spellbooks:cooldown_ring" }
+					type: "item"
+				}
+				{
+					id: "5CA612A09671CEF8"
+					item: { count: 1, id: "irons_spellbooks:cast_time_ring" }
+					type: "item"
+				}
+				{
+					id: "0C77A3B7020B9C17"
+					item: { count: 1, id: "irons_spellbooks:silver_ring" }
+					type: "item"
+				}
+				{
+					id: "65A5C46A48E8469F"
+					item: { count: 1, id: "irons_spellbooks:mana_ring" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			id: "1B5966A6D00F42D9"
+			rewards: [{
+				id: "09CB183DB18100E5"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "67A30B38BABA3C57"
+					item: { count: 1, id: "iss_magicfromtheeast:bagua_mirror" }
+					type: "item"
+				}
+				{
+					id: "50A9D10F76C903FF"
+					item: { count: 1, id: "artifacts:crystal_heart" }
+					type: "item"
+				}
+				{
+					id: "6F581AB6D8CDFA12"
+					item: { count: 1, id: "iss_magicfromtheeast:jade_pendant" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "24FE16788AAD170E"
+			rewards: [{
+				id: "7ECB3299B2E4B5CF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1FC1999C4307FC94"
+					item: { count: 1, id: "artifacts:obsidian_skull" }
+					type: "item"
+				}
+				{
+					id: "393C929F47721B54"
+					item: { count: 1, id: "artifacts:antidote_vessel" }
+					type: "item"
+				}
+				{
+					id: "6D680F31C718A45B"
+					item: { count: 1, id: "artifacts:chorus_totem" }
+					type: "item"
+				}
+				{
+					id: "629A63487164007B"
+					item: { count: 1, id: "iss_magicfromtheeast:coins_sword" }
+					type: "item"
+				}
+				{
+					id: "07E9C5C7FD95D008"
+					item: { components: { "irons_spellbooks:affinity_data": { bonuses: { "iss_magicfromtheeast:jiangshi_invoke": 2 } } }, count: 1, id: "iss_magicfromtheeast:rusted_coins_sword" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			id: "3467A667B8A55E00"
+			rewards: [{
+				id: "75F16C5067F79E08"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					id: "692AC770D7CFF8E9"
+					item: { count: 1, id: "artifacts:cloud_in_a_bottle" }
+					type: "item"
+				}
+				{
+					id: "4D1FB917A26C8759"
+					item: { count: 1, id: "artifacts:universal_attractor" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			id: "1164ECE00370CB7B"
+			rewards: [{
+				id: "778A349FAAEBFC5F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "63CB0A3C97A8BDBE"
+					item: { count: 1, id: "artifacts:warp_drive" }
+					type: "item"
+				}
+				{
+					id: "36778E9D0800AB07"
+					item: { count: 1, id: "artifacts:helium_flamingo" }
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.5d
+		}
+		{
+			id: "44B5EE463B467926"
+			rewards: [{
+				id: "231447DE6B7448D8"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "420ADFBCD6D65EC4"
+					item: { count: 1, id: "artifacts:bunny_hoppers" }
+					type: "item"
+				}
+				{
+					id: "02DDD53257C3FF17"
+					item: { count: 1, id: "artifacts:running_shoes" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			id: "469F6CC93F386C31"
+			rewards: [{
+				id: "2CCACC1E35D11026"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0BDFB53C8C1E4001"
+					item: { count: 1, id: "artifacts:kitty_slippers" }
+					type: "item"
+				}
+				{
+					id: "49E94EAAF705B49B"
+					item: { count: 1, id: "artifacts:flippers" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			id: "7A9D8CB5ED4A6B1C"
+			rewards: [{
+				id: "075979A5001AEF13"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					id: "028820D3CC2B579F"
+					item: { count: 1, id: "artifacts:snowshoes" }
+					type: "item"
+				}
+				{
+					id: "45B4C7DA7D5931BB"
+					item: { count: 1, id: "artifacts:aqua_dashers" }
+					type: "item"
+				}
+				{
+					id: "6DC0D3B2B41FCAD1"
+					item: { count: 1, id: "artifacts:strider_shoes" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 4.5d
+		}
+		{
+			id: "4218F6E0430B190C"
+			rewards: [{
+				id: "4BB9C9858F0CCEB7"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "31738B998C54D518"
+					item: { count: 1, id: "artifacts:rooted_boots" }
+					type: "item"
+				}
+				{
+					id: "2BC3EC921B0D089F"
+					item: { count: 1, id: "cataclysm:sturdy_boots" }
+					type: "item"
+				}
+			]
+			x: 15.0d
+			y: 6.5d
+		}
+		{
+			id: "1A1F4138D32ADC70"
+			rewards: [{
+				id: "67B8D95CDA69107D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					id: "5BD0E4D5B684C427"
+					item: { count: 1, id: "twilightforest:charm_of_life_2" }
+					type: "item"
+				}
+				{
+					id: "229A7525C9A3060B"
+					item: { count: 1, id: "beyonddimensions:net_terminal_item" }
+					type: "item"
+				}
+				{
+					id: "643E3BA4D753606C"
+					item: { count: 1, id: "iceandfire:hydra_heart" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			id: "31D2F941929D88CD"
+			rewards: [{
+				id: "1A54464505E8E08F"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "74FE2E92572B48E2"
+				item: { count: 1, id: "twilightforest:charm_of_keeping_3" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 2.5d
+		}
+		{
+			id: "60E6ED7ED056ABDD"
+			rewards: [{
+				id: "4E57D546E19ABF2A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "6B822DBE9955BF8F"
+				item: { count: 1, id: "twilightforest:charm_of_keeping_2" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			id: "1ECC3AFD4ECADE42"
+			rewards: [{
+				id: "4D96139E28E3A7F1"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "2368F3BA86AE7311"
+					item: { count: 1, id: "twilightforest:charm_of_life_1" }
+					type: "item"
+				}
+				{
+					id: "2A9D1C35E59E8918"
+					item: { count: 1, id: "twilightforest:charm_of_keeping_1" }
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 6.5d
+		}
+		{
+			id: "69BE2E1BCBE71766"
+			rewards: [{
+				id: "109689EAE9558929"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "2A76994152491E3F"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ { id: "gametechbcs_spellbooks:nullflare", index: 0, level: 5, locked: 1b }, { id: "gametechbcs_spellbooks:aerial_collapse", index: 1, level: 5, locked: 1b } ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "gametechbcs_spellbooks:gtbcs_magical_repository" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			id: "4385F7925457C289"
+			rewards: [{
+				id: "6DB294D0BC2ACAE6"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6A5527B8DD2FA037"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:netherite_spell_book" }
+					type: "item"
+				}
+				{
+					id: "1198F275190812DB"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "alshanex_familiars:familiar_spellbook" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 2.5d
+		}
+		{
+			id: "7B8C08F5F32626E1"
+			rewards: [{
+				id: "39AB605732A76B6C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			size: 1.3d
+			tasks: [
+				{
+					id: "4A7371E5F138A132"
+					item: { components: { "irons_spellbooks:affinity_data": { bonuses: { "irons_spellbooks:blood_slash": 1, "irons_spellbooks:blood_step": 1 } }, "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:cursed_doll_spell_book" }
+					type: "item"
+				}
+				{
+					id: "02AD471E0679E4C6"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ { id: "irons_spellbooks:fang_strike", index: 0, level: 6, locked: 1b }, { id: "irons_spellbooks:fang_ward", index: 1, level: 4, locked: 1b }, { id: "irons_spellbooks:summon_vex", index: 2, level: 4, locked: 1b } ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:evoker_spell_book" }
+					type: "item"
+				}
+				{
+					id: "45BC3C7B1C31D3C8"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:blaze_spell_book" }
+					type: "item"
+				}
+				{
+					id: "4BC9BD62B9733D4D"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 12, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:dragonskin_spell_book" }
+					type: "item"
+				}
+				{
+					id: "66907C01EAEC7639"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:villager_spell_book" }
+					type: "item"
+				}
+				{
+					id: "2161E22ABA966C8E"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:druidic_spell_book" }
+					type: "item"
+				}
+				{
+					id: "76CFCD82CF4520A4"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "iss_magicfromtheeast:ritual_orihon" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 4.5d
+		}
+		{
+			id: "11C9E6E6BAB0A735"
+			rewards: [{
+				id: "7EBB4F47858F1B15"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "gear"
+			tasks: [
+				{
+					id: "6C920DCAE13BEA3F"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 6, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:iron_spell_book" }
+					type: "item"
+				}
+				{
+					id: "529AC6F3B2EC6A53"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 8, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:rotten_spell_book" }
+					type: "item"
+				}
+				{
+					id: "05531E136DFD0486"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 5, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:copper_spell_book" }
+					type: "item"
+				}
+				{
+					id: "463D2CE025B2E7B0"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 10, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:diamond_spell_book" }
+					type: "item"
+				}
+				{
+					id: "78314213BA9177EF"
+					item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 8, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:gold_spell_book" }
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"1B49BF139BC95806"
+				"2F3416393FD59904"
+				"0B21BEEF0BACA869"
+				"54A9EA09DB80D187"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "curios:slot/empty_head_slot"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "517B7C0FB7C6E380"
+			rewards: [
+				{
+					id: "07A86A9ED55EAB2D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 10
+					id: "004B620C2781379C"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "1DCCE0E79FC6320E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"16B32CB0D55A9718"
+				"145D2D48D83B6D72"
+				"7C41D5EB11A83677"
+				"386CC89DE12CDBE2"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "curios:slot/empty_necklace_slot"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6CB7E3C2DE9FA1DC"
+			rewards: [
+				{
+					id: "3EAAFA339B29412B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 10
+					id: "253BCAB8669D11E5"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "43EAFCF2426B45B8"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3E9235C058186DC1"
+				"41DB497093B18B47"
+				"4F9732AC25D1D1CA"
+				"61DA1759088CDA4D"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "curios:slot/empty_hands_slot"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "44DBC43AEBA8B676"
+			rewards: [
+				{
+					id: "729FF90DBA5B754D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 10
+					id: "613A361AEA6438B2"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "4F968516AFE8BA13"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5D56B0917C5223A6"
+				"217D19EC778156E9"
+				"7FC498B5DDFD8500"
+				"61ACAF91D4015A4E"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "curios:slot/empty_ring_slot"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "762DDE9C0729E876"
+			rewards: [
+				{
+					id: "44E39501124A5A8A"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 10
+					id: "0D0310DD02522528"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "6856CF375A9A856A"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"44B5EE463B467926"
+				"469F6CC93F386C31"
+				"7A9D8CB5ED4A6B1C"
+				"4218F6E0430B190C"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:item/empty_armor_slot_boots"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "34155DB28754AEA6"
+			rewards: [
+				{
+					id: "1BB16051F7601E0F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 10
+					id: "7CDAD7480EDF81BC"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "3BACEB9E174299AD"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1A1F4138D32ADC70"
+				"31D2F941929D88CD"
+				"60E6ED7ED056ABDD"
+				"1ECC3AFD4ECADE42"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "curios:slot/empty_charm_slot"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "17F6BAB9A64544C9"
+			rewards: [
+				{
+					id: "3BFE6636700BA07E"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 10
+					id: "389AF48F1F7E113F"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "7341C165355B3812"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"69BE2E1BCBE71766"
+				"4385F7925457C289"
+				"7B8C08F5F32626E1"
+				"11C9E6E6BAB0A735"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "curios:slot/spellbook_slot"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2A93227E5737BF76"
+			rewards: [
+				{
+					id: "0A5786FD87841187"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 10
+					id: "1FF04122F4A9706E"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "2499DC9A73A990AE"
+				type: "checkmark"
+			}]
+			x: 21.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1B5966A6D00F42D9"
+				"24FE16788AAD170E"
+				"3467A667B8A55E00"
+				"1164ECE00370CB7B"
+			]
+			icon: {
+				components: {
+					"ftbquests:icon": "curios:slot/empty_belt_slot"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "72D2474557AFE788"
+			rewards: [
+				{
+					id: "5273F12022DF223B"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 10
+					id: "2FEA9FF0362319C1"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "11DAD53F00568CF2"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"517B7C0FB7C6E380"
+				"6CB7E3C2DE9FA1DC"
+				"44DBC43AEBA8B676"
+				"762DDE9C0729E876"
+				"72D2474557AFE788"
+				"34155DB28754AEA6"
+				"17F6BAB9A64544C9"
+				"2A93227E5737BF76"
+			]
+			hide_dependency_lines: true
+			icon: {
+				id: "kubejs:progenitor_dragon_ball"
+			}
+			icon_scale: 2.0d
+			id: "42921D7314712236"
+			rewards: [{
+				id: "0A6A0F02815BD904"
+				item: {
+					count: 1
+					id: "kubejs:progenitor_dragon_ball"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "0A3867D0AE367B8F"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: -6.0d
+		}
+	]
+}

@@ -1,0 +1,4084 @@
+{
+  "values": {
+    "dragonsurvival:cave_dragon": [
+      {
+        "items": "#minecraft:coals",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "#c:raw_materials",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "#c:ingots",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:carrot",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "minecraft:potato",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:baked_potato",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:beetroot",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_beef",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_porkchop",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_mutton",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_chicken",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_rabbit",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_cod",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_salmon",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "minecraft:bread",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:cookie",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:pumpkin_pie",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 5.0
+        }
+      },
+      {
+        "items": "minecraft:mushroom_stew",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:beetroot_soup",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:rabbit_stew",
+        "properties": {
+          "nutrition": 14,
+          "saturation": 22.0
+        }
+      },
+      {
+        "items": "minecraft:emerald",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:lapis_lazuli",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "minecraft:diamond",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "dragonsurvival:charged_coal",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "dragonsurvival:charred_meat",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "dragonsurvival:cave_dragon_treat",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 4,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "dragonsurvival:charred_seafood",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 11.0
+        }
+      },
+      {
+        "items": "dragonsurvival:charred_vegetable",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "dragonsurvival:charred_mushroom",
+        "properties": {
+          "nutrition": 9,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "dragonsurvival:charged_soup",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 15,
+          "saturation": 15.0
+        }
+      },
+      {
+        "items": "dragonsurvival:hot_dragon_rod",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 4,
+          "saturation": 15.0
+        }
+      },
+      {
+        "items": "dragonsurvival:explosive_copper",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "dragonsurvival:double_quartz",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "dragonsurvival:quartz_explosive_copper",
+        "properties": {
+          "nutrition": 12,
+          "saturation": 18.0
+        }
+      }
+    ],
+    "dragonsurvival:forest_dragon": [
+      {
+        "items": "#c:foods/raw_meat",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/berry",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "#c:mushrooms",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "#c:vegetables",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 4,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "#c:fruits",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 4,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "#minecraft:saplings",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:carrot",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "minecraft:potato",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:baked_potato",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:beetroot",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_beef",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_porkchop",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_mutton",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_chicken",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_rabbit",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_cod",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_salmon",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "minecraft:bread",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:cookie",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:pumpkin_pie",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 5.0
+        }
+      },
+      {
+        "items": "minecraft:mushroom_stew",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:beetroot_soup",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:rabbit_stew",
+        "properties": {
+          "nutrition": 14,
+          "saturation": 22.0
+        }
+      },
+      {
+        "items": "minecraft:sweet_berries",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 2,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "minecraft:melon_slice",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:rotten_flesh",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:spider_eye",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "minecraft:rabbit",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "minecraft:poisonous_potato",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:chorus_fruit",
+        "properties": {
+          "nutrition": 9,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "minecraft:brown_mushroom",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:red_mushroom",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "minecraft:honey_bottle",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 1.0,
+          "using_converts_to": {
+            "id": "minecraft:glass_bottle"
+          }
+        }
+      },
+      {
+        "items": "minecraft:warped_fungus",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "minecraft:crimson_fungus",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "dragonsurvival:forest_dragon_treat",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 4,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "dragonsurvival:meat_chorus_mix",
+        "properties": {
+          "nutrition": 12,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "dragonsurvival:meat_wild_berries",
+        "properties": {
+          "nutrition": 12,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "dragonsurvival:smelly_meat_porridge",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "dragonsurvival:diamond_chorus",
+        "properties": {
+          "nutrition": 15,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "dragonsurvival:luminous_ointment",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "dragonsurvival:sweet_sour_rabbit",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "additionaldragons:cursed_marrow",
+        "properties": {
+          "nutrition": 0,
+          "saturation": 0.0
+        }
+      },
+      {
+        "items": "star_dragon:star_sweetberries",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 2,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "star_dragon:star_beef",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "star_dragon:star_porkchop",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "star_dragon:star_mutton",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "star_dragon:star_chicken",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "star_dragon:star_rabbit",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 8.0
+        }
+      }
+    ],
+    "dragonsurvival:sea_dragon": [
+      {
+        "items": "#c:foods/raw_fish",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:kelp",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:dried_kelp",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 2,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "minecraft:pufferfish",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "minecraft:carrot",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "minecraft:potato",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:baked_potato",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:beetroot",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_beef",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_porkchop",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_mutton",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_chicken",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_rabbit",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_cod",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:cooked_salmon",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "minecraft:bread",
+        "properties": {
+          "nutrition": 5,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:cookie",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:pumpkin_pie",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 5.0
+        }
+      },
+      {
+        "items": "minecraft:mushroom_stew",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:beetroot_soup",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "minecraft:rabbit_stew",
+        "properties": {
+          "nutrition": 14,
+          "saturation": 22.0
+        }
+      },
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "dragonsurvival:sea_dragon_treat",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 4,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "dragonsurvival:seasoned_fish",
+        "properties": {
+          "nutrition": 12,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "dragonsurvival:golden_coral_pufferfish",
+        "properties": {
+          "nutrition": 12,
+          "saturation": 14.0
+        }
+      },
+      {
+        "items": "dragonsurvival:frozen_raw_fish",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "dragonsurvival:golden_turtle_egg",
+        "properties": {
+          "nutrition": 15,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "additionaldragons:slippery_sushi",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "star_dragon:star_cod",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "star_dragon:star_salmon",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "star_dragon:star_tropical_fish",
+        "properties": {
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      }
+    ],
+    "dragonsurvival:tundra_dragon": [
+      {
+        "items": "#c:foods/raw_meat",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#tundradragon:chilledmeats",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 7,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "#c:foods/cooked_meat",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/raw_fish",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/cooked_fish",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:packed_ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 2,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "minecraft:blue_ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 4,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "biomeswevegone:black_ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 8,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "biomeswevegone:packed_black_ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 16,
+          "saturation": 16.0
+        }
+      },
+      {
+        "items": "minecraft:snow_block",
+        "properties": {
+          "nutrition": 0,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:powder_snow_bucket",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 6.0,
+          "using_converts_to": {
+            "id": "minecraft:bucket"
+          }
+        }
+      },
+      {
+        "items": "minecraft:rotten_flesh",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:spider_eye",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "minecraft:rabbit",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "dragonsurvival:frozen_raw_fish",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_steak",
+        "properties": {
+          "nutrition": 9,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_rabbit",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_chicken",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_mutton",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_porkchop",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "tundradragon:tundra_dragon_treat",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 8.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "amplifier": 0,
+                "duration": 1200,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "tundradragon:snowy_stew",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 12.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:regeneration",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "tundradragon:popsicle",
+        "properties": {
+          "nutrition": 12,
+          "saturation": 12.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:regeneration",
+                "amplifier": 1,
+                "duration": 200,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 0,
+                "duration": 6000,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "tundradragon:infused_ice_crystal",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 4.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "tundradragon:supercooling",
+                "amplifier": 0,
+                "duration": 1800,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:raw_venison",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "twilightforest:raw_meef",
+        "properties": {
+          "nutrition": 9,
+          "saturation": 5.0
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      }
+    ],
+    "dragonsurvival:tundra_dragon_human": [
+      {
+        "items": "#c:foods/raw_meat",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#tundradragon:chilledmeats",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 7,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "#c:foods/cooked_meat",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/raw_fish",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/cooked_fish",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 1,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "minecraft:packed_ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 2,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "minecraft:blue_ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 4,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "biomeswevegone:black_ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 8,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "biomeswevegone:packed_black_ice",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 16,
+          "saturation": 16.0
+        }
+      },
+      {
+        "items": "minecraft:snow_block",
+        "properties": {
+          "nutrition": 0,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:powder_snow_bucket",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 6.0,
+          "using_converts_to": {
+            "id": "minecraft:bucket"
+          }
+        }
+      },
+      {
+        "items": "minecraft:rotten_flesh",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:spider_eye",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "minecraft:rabbit",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "dragonsurvival:frozen_raw_fish",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_steak",
+        "properties": {
+          "nutrition": 9,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_rabbit",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_chicken",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_mutton",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "tundradragon:freezerburned_porkchop",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "tundradragon:tundra_dragon_treat",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 8.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "amplifier": 0,
+                "duration": 1200,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "tundradragon:snowy_stew",
+        "properties": {
+          "nutrition": 10,
+          "saturation": 12.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:regeneration",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "tundradragon:popsicle",
+        "properties": {
+          "nutrition": 12,
+          "saturation": 12.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:regeneration",
+                "amplifier": 1,
+                "duration": 200,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 0,
+                "duration": 6000,
+                "ambient": true,
+                "show_particles": true,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "tundradragon:infused_ice_crystal",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 4.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "tundradragon:supercooling",
+                "amplifier": 0,
+                "duration": 1800,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:raw_venison",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "twilightforest:raw_meef",
+        "properties": {
+          "nutrition": 9,
+          "saturation": 5.0
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      }
+    ],
+    "dragonsurvival:aether_dragon": [
+      {
+        "items": "ds_aether_addon:aether_dragon_treat",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 4,
+          "saturation": 8.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "ds_aether_addon:stuffedegg",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.0,
+          "nutrition": 5,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "ds_aether_addon:chopfordragon",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.2,
+          "nutrition": 8,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "ds_aether_addon:stroganina",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.2,
+          "nutrition": 8,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "ds_aether_addon:dim_sum",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 0.5,
+          "nutrition": 6,
+          "saturation": 8.0,
+          "effects": [
+            {
+              "effect": {
+                "id": "beloong:serene",
+                "amplifier": 0,
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "ds_aether_addon:morning_tea",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.0,
+          "nutrition": 2,
+          "saturation": 4.0,
+          "effects": [
+            {
+              "effect": {
+                "id": "beloong:serene",
+                "amplifier": 1,
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "ds_aether_addon:mistral",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.5,
+          "nutrition": 12,
+          "saturation": 18.0
+        }
+      },
+      {
+        "items": "minecraft:honeycomb",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:honeycomb_block",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "minecraft:breeze_rod",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 16,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "minecraft:phantom_membrane",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 10,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "#minecraft:flowers",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "#c:eggs",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:turtle_egg",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 3,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:sniffer_egg",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 10,
+          "saturation": 18.0
+        }
+      },
+      {
+        "items": "#c:foods/raw_fish",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:wispy_cloud",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "twilightforest:fluffy_cloud",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "twilightforest:rainy_cloud",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "twilightforest:snowy_cloud",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/raw_meat",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:rotten_flesh",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "minecraft:rabbit",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "minecraft:honey_bottle",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 10.0,
+          "using_converts_to": {
+            "id": "minecraft:glass_bottle"
+          }
+        }
+      },
+      {
+        "items": "twilightforest:raw_venison",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "twilightforest:raw_meef",
+        "properties": {
+          "nutrition": 9,
+          "saturation": 5.0
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      }
+    ],
+    "dragonsurvival:aether_dragon_human": [
+      {
+        "items": "ds_aether_addon:aether_dragon_treat",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 4,
+          "saturation": 8.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "ds_aether_addon:stuffedegg",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.0,
+          "nutrition": 5,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "ds_aether_addon:chopfordragon",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.2,
+          "nutrition": 8,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "ds_aether_addon:stroganina",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.2,
+          "nutrition": 8,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "ds_aether_addon:dim_sum",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 0.5,
+          "nutrition": 6,
+          "saturation": 8.0,
+          "effects": [
+            {
+              "effect": {
+                "id": "beloong:serene",
+                "amplifier": 0,
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "ds_aether_addon:morning_tea",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.0,
+          "nutrition": 2,
+          "saturation": 4.0,
+          "effects": [
+            {
+              "effect": {
+                "id": "beloong:serene",
+                "amplifier": 1,
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "ds_aether_addon:mistral",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.5,
+          "nutrition": 12,
+          "saturation": 18.0
+        }
+      },
+      {
+        "items": "minecraft:honeycomb",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:honeycomb_block",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "minecraft:breeze_rod",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 16,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "minecraft:phantom_membrane",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 10,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "#minecraft:flowers",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "#c:eggs",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:turtle_egg",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 3,
+          "saturation": 6.0
+        }
+      },
+      {
+        "items": "minecraft:sniffer_egg",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 10,
+          "saturation": 18.0
+        }
+      },
+      {
+        "items": "#c:foods/raw_fish",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 2,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:wispy_cloud",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "twilightforest:fluffy_cloud",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "twilightforest:rainy_cloud",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "twilightforest:snowy_cloud",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/raw_meat",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "minecraft:rotten_flesh",
+        "properties": {
+          "nutrition": 2,
+          "saturation": 2.0
+        }
+      },
+      {
+        "items": "minecraft:rabbit",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "minecraft:honey_bottle",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 10.0,
+          "using_converts_to": {
+            "id": "minecraft:glass_bottle"
+          }
+        }
+      },
+      {
+        "items": "twilightforest:raw_venison",
+        "properties": {
+          "nutrition": 7,
+          "saturation": 7.0
+        }
+      },
+      {
+        "items": "twilightforest:raw_meef",
+        "properties": {
+          "nutrition": 9,
+          "saturation": 5.0
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      }
+    ],
+    "dragonsurvival:beginner_aether_dragon": [
+      {
+        "items": "ds_aether_addon:aether_dragon_treat",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 4,
+          "saturation": 8.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "ds_aether_addon:stuffedegg",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.0,
+          "nutrition": 5,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "ds_aether_addon:chopfordragon",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.2,
+          "nutrition": 8,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "ds_aether_addon:stroganina",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.2,
+          "nutrition": 8,
+          "saturation": 12.0
+        }
+      },
+      {
+        "items": "ds_aether_addon:dim_sum",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 0.5,
+          "nutrition": 6,
+          "saturation": 8.0,
+          "effects": [
+            {
+              "effect": {
+                "id": "beloong:serene",
+                "amplifier": 0,
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "ds_aether_addon:morning_tea",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.0,
+          "nutrition": 2,
+          "saturation": 4.0,
+          "effects": [
+            {
+              "effect": {
+                "id": "beloong:serene",
+                "amplifier": 1,
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "ds_aether_addon:mistral",
+        "properties": {
+          "can_always_eat": true,
+          "eat_seconds": 1.5,
+          "nutrition": 12,
+          "saturation": 18.0
+        }
+      }
+    ],
+    "#dragonsurvival:crystcursed_dragon": [
+      {
+        "items": "crystcursed_dragon:crystcursed_dragon_treat",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 4,
+          "saturation": 8.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 1200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "minecraft:ominous_bottle"
+      },
+      {
+        "items": "crystcursed_dragon:golden_amethyst_shard",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 4,
+          "saturation": 8.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "#c:gems",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 6,
+          "saturation": 6.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "#c:gems/amethyst",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 4,
+          "saturation": 8.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "#c:gems/quartz",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 4,
+          "saturation": 6.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "#c:gems/lapis",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 4,
+          "saturation": 6.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "minecraft:end_crystal",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 12,
+          "saturation": 6.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "fdbosses:geburah_explosive_crystal",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 1,
+          "saturation": 0.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "tundradragon:infused_ice_crystal",
+        "properties": {
+          "nutrition": 4,
+          "saturation": 4.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "tundradragon:supercooling",
+                "amplifier": 0,
+                "duration": 1800,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "eternal_starlight:red_starlight_crystal_shard",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 8,
+          "saturation": 6.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "eternal_starlight:blue_starlight_crystal_shard",
+        "properties": {
+          "eat_seconds": 0.6,
+          "nutrition": 8,
+          "saturation": 6.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "eternal_starlight:mana_crystal",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 40,
+          "saturation": 40.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 2400
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "eternal_starlight:terra_crystal",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 10,
+          "saturation": 10.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 600
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "eternal_starlight:wind_crystal",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 10,
+          "saturation": 10.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 600
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "eternal_starlight:water_crystal",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 10,
+          "saturation": 10.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 600
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "eternal_starlight:lunar_crystal",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 10,
+          "saturation": 10.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 600
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "eternal_starlight:blaze_crystal",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 10,
+          "saturation": 10.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 600
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "eternal_starlight:light_crystal",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 10,
+          "saturation": 10.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:source_of_magic",
+                "duration": 600
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "dragonsurvival:double_quartz",
+        "properties": {
+          "eat_seconds": 1.2,
+          "nutrition": 8,
+          "saturation": 6.0,
+          "can_always_eat": true
+        }
+      },
+      {
+        "items": "#c:foods/raw_meat",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/cooked_meat"
+      },
+      {
+        "items": "#c:foods/raw_fish",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/cooked_fish"
+      }
+    ],
+    "dragonsurvival:frostfire_dragon": [
+      {
+        "items": "#c:foods/raw_meat",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "#c:foods/cooked_meat",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 4,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "#c:foods/raw_fish",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 2,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "#c:foods/cooked_fish",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 3,
+          "saturation": 2.5
+        }
+      },
+      {
+        "items": "#c:foods/berry",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 2,
+          "saturation": 0.6
+        }
+      },
+      {
+        "items": "#c:foods/fruit",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 3,
+          "saturation": 1.8
+        },
+        "retain_effects": true
+      },
+      {
+        "items": "#c:foods/soup",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 4,
+          "saturation": 3.5
+        }
+      },
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "dragonsurvival:charged_soup",
+        "properties": {
+          "nutrition": 16,
+          "saturation": 16.0,
+          "effects": [
+            {
+              "effect": {
+                "id": "dragonsurvival:lava_vision",
+                "duration": 2000
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "dragonsurvival:hot_dragon_rod",
+        "properties": {
+          "nutrition": 6,
+          "saturation": 8.0
+        }
+      },
+      {
+        "items": "frostfire_dragon:blazeblue_berry",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 5,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "frostfire_dragon:blazeblue_jam",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 6,
+          "saturation": 4.0
+        }
+      },
+      {
+        "items": "frostfire_dragon:scorchblue_raw_meat",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 7,
+          "saturation": 5.0
+        }
+      },
+      {
+        "items": "frostfire_dragon:scorchblue_roast",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 10,
+          "saturation": 8.0,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:regeneration",
+                "duration": 200,
+                "amplifier": 1
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "frostfire_dragon:honeydew_raw_wings",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 7,
+          "saturation": 5.5
+        }
+      },
+      {
+        "items": "frostfire_dragon:searhoney_roasted_wings",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 9,
+          "saturation": 7.5,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:regeneration",
+                "duration": 200,
+                "amplifier": 0
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:speed",
+                "duration": 200,
+                "amplifier": 0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "frostfire_dragon:scorchblue_honeyed_fish",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 9,
+          "saturation": 7.5,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:regeneration",
+                "duration": 200,
+                "amplifier": 1
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:night_vision",
+                "duration": 300,
+                "amplifier": 0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "frostfire_dragon:blazeblue_drumstick",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 8,
+          "saturation": 6.5
+        }
+      },
+      {
+        "items": "frostfire_dragon:frostcap_mushroom",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 5,
+          "saturation": 3.0
+        }
+      },
+      {
+        "items": "frostfire_dragon:frostspring_sashimi",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 7,
+          "saturation": 5.0,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:water_breathing",
+                "duration": 2000
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "frostfire_dragon:frostglow_grilled_fish",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 8,
+          "saturation": 6.5,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:night_vision",
+                "duration": 2000
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "frostfire_dragon:crystalice_stew",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 14,
+          "saturation": 12.0,
+          "using_converts_to": {
+            "id": "minecraft:bucket"
+          },
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:health_boost",
+                "amplifier": 2,
+                "duration": 200
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 2,
+                "duration": 1
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "frostfire_dragon:crystalice_fresh_bowl",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 14,
+          "saturation": 12.0,
+          "using_converts_to": {
+            "id": "minecraft:bucket"
+          },
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 2,
+                "duration": 200
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "frostfire_dragon:frostcap_ice_roasted_meat",
+        "properties": {
+          "eat_seconds": 1.0,
+          "nutrition": 13,
+          "saturation": 10.0
+        }
+      },
+      {
+        "items": "minecraft:enchanted_book",
+        "properties": {
+          "eat_seconds": 0.8,
+          "nutrition": 14,
+          "saturation": 14.0,
+          "can_always_eat": true,
+          "using_converts_to": {
+            "id": "minecraft:book"
+          }
+        }
+      }
+    ],
+    "dragonsurvival:star_dragon": [
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "dragonsurvival:wing_kirin": [
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "dragonsurvival:dihuang_loong": [
+      {
+        "items": "artifacts:everlasting_beef",
+        "properties": {
+          "nutrition": 3,
+          "saturation": 1.0
+        }
+      },
+      {
+        "items": "artifacts:eternal_steak",
+        "properties": {
+          "nutrition": 8,
+          "saturation": 13.0
+        }
+      },
+      {
+        "items": "iceandfire:dragon_meal",
+        "properties": {
+          "eat_seconds": 2.0,
+          "nutrition": 2,
+          "saturation": 2.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:saturation",
+                "amplifier": 0,
+                "duration": 100,
+                "ambient": true,
+                "show_particles": false,
+                "show_icon": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "twilightforest:meef_stroganoff",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 8,
+          "saturation": 9.0
+        }
+      },
+      {
+        "items": "twilightforest:hydra_chop",
+        "properties": {
+          "can_always_eat": true,
+          "nutrition": 18,
+          "saturation": 72.0
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_1",
+        "properties": {
+          "eat_seconds": 0.5,
+          "nutrition": 2,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 2,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_2",
+        "properties": {
+          "eat_seconds": 1.5,
+          "nutrition": 4,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 5,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 4,
+                "duration": 1200,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      },
+      {
+        "items": "alshanex_familiars:life_fruit_tier_3",
+        "properties": {
+          "eat_seconds": 3.0,
+          "nutrition": 6,
+          "saturation": 0.0,
+          "can_always_eat": true,
+          "effects": [
+            {
+              "effect": {
+                "id": "minecraft:instant_health",
+                "amplifier": 1,
+                "duration": 100,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:absorption",
+                "amplifier": 24,
+                "duration": 2400,
+                "show_icon": false
+              }
+            },
+            {
+              "effect": {
+                "id": "minecraft:strength",
+                "amplifier": 9,
+                "duration": 2400,
+                "show_icon": false
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,303 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "storage"
+	group: "0476E1FA2E206D30"
+	icon: {
+		id: "beyonddimensions:net_creater"
+	}
+	id: "55C8A3D60EBA8E20"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "beyonddimensions:net_creater"
+			}
+			icon_scale: 1.5d
+			id: "4A5D5042C28278A2"
+			rewards: [{
+				id: "4270525316638F80"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				id: "731BFF3C8BBBF857"
+				item: { count: 1, id: "beyonddimensions:net_creater" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A5D5042C28278A2"]
+			id: "317F86F342B23460"
+			rewards: [{
+				id: "127D2BB467084B94"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				icon: {
+					id: "beyonddimensions:net_furnace_block"
+				}
+				id: "31D7C8713F316B15"
+				observation_type: "block"
+				observe_type: 0
+				timer: 60L
+				to_observe: "beyonddimensions:net_furnace_block"
+				type: "observation"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A5D5042C28278A2"]
+			id: "223C6A086E3917D0"
+			rewards: [{
+				id: "0559C143188911AE"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "18D158E31F3F6C2E"
+				item: { count: 1, id: "beyonddimensions:space_time_stable_frame" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "28E29AA14A69F617"
+			rewards: [{
+				id: "6E5297E95E4024A0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4F751D1812B4ACD9"
+				item: { count: 1, id: "beyonddimensions:net_member_inviter" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["28E29AA14A69F617"]
+			id: "3870D9E7C938B489"
+			rewards: [{
+				id: "5036C54AD3306FDC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4CD6B3C93ED1FE00"
+				item: { count: 1, id: "beyonddimensions:net_terminal_block" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["28E29AA14A69F617"]
+			id: "3788A310F9FCF833"
+			rewards: [{
+				id: "48095B35CF584A6F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0AB3A478470ED969"
+				item: { count: 1, id: "beyonddimensions:net_terminal_item" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "790877257A40CEF8"
+			rewards: [{
+				id: "583AFBAEBFEB8E57"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4007BA14953C939D"
+				item: { count: 1, id: "beyonddimensions:net_manager_inviter" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "6501A79D7C2DC803"
+			rewards: [{
+				id: "6C95DDD73399051A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "321405644AD7FBA3"
+				item: { count: 1, id: "beyonddimensions:net_gifter" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "5966396EB517125D"
+			rewards: [{
+				id: "566D01F669E1782E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "77230EBEE666A56F"
+				item: { count: 1, id: "beyonddimensions:net_destroyer" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "4F22E8922ED55EE2"
+			rewards: [{
+				id: "74C100082AFE4A3B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "596921717B583DA6"
+				item: { count: 1, id: "beyonddimensions:net_control" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "61D94A7F289D6DE8"
+			rewards: [{
+				id: "2C40CE0CE44289D1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5B86B842911284A8"
+				item: { count: 1, id: "beyonddimensions:net_energy_pathway" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "246AF6AE22BD5403"
+			rewards: [{
+				id: "1C6CB9FE93B14553"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3DE86D267BF4F389"
+				item: { count: 1, id: "beyonddimensions:net_pathway" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "2FB59F656446274D"
+			rewards: [{
+				id: "54F16F426C3B9A88"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0820ED4A40498632"
+				item: { count: 1, id: "beyonddimensions:net_interface" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "20A6123E18C27B8B"
+			rewards: [{
+				id: "4745576F9A6C4C49"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2098A51A858F0F63"
+				item: { count: 1, id: "beyonddimensions:xp_exchange_item" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4A5D5042C28278A2"]
+			id: "5C18A4A80ABB1440"
+			rewards: [{
+				id: "31B92BE564893E25"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "102641340C34FAAA"
+				item: { count: 1, id: "beyonddimensions:shattered_space_time_crystallization" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["223C6A086E3917D0"]
+			id: "1C3B08B3C64F2810"
+			rewards: [{
+				id: "54059899CF321649"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0F5D4368AE809138"
+				item: { count: 1, id: "beyonddimensions:net_hopper_block" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			can_repeat: true
+			id: "0589086E35F81C3A"
+			optional: true
+			rewards: [{
+				id: "6A55BBBE184CA35F"
+				item: {
+					count: 1
+					id: "beyonddimensions:stable_space_time_fragment"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "7D325B94F35992D8"
+				item: { count: 1, id: "beyonddimensions:unstable_space_time_fragment" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,53 @@
+{
+	"values": [
+		"dragonsurvival:frigid_breath",
+		"dragonsurvival:shatter",
+		"dragonsurvival:icicle",
+		"dragonsurvival:be_tundra_human",
+		"dragonsurvival:precise_hearing",
+		"dragonsurvival:blizzard",
+		"dragonsurvival:tundra_magic",
+		"dragonsurvival:tundra_athletics",
+		"dragonsurvival:thick_ice",
+		"dragonsurvival:snowdrift",
+		"dragonsurvival:ice_immunity",
+		"dragonsurvival:snow_sense",
+		"dragonsurvival:tundra_claws_and_teeth",
+		"dragonsurvival:tundra_wings",
+		"dragonsurvival:tundra_spin",
+
+		"dragonsurvival:wind_breath",
+		"dragonsurvival:typhoon",
+		"dragonsurvival:levitation",
+		"dragonsurvival:behuman",
+		"dragonsurvival:fair_wind",
+		"dragonsurvival:weather_dance",
+		"dragonsurvival:aether_wings",
+		"dragonsurvival:air_magic",
+		"dragonsurvival:wide_lungs",
+		"dragonsurvival:qi_concentration",
+		"dragonsurvival:weathers_child",
+		"dragonsurvival:aether_spin",
+		"dragonsurvival:aether_immunity",
+		"dragonsurvival:aether_claws_and_teeth",
+		"dragonsurvival:feather_falling",
+
+		"dragonsurvival:passive_recharge",
+		"dragonsurvival:astral_wings",
+		"dragonsurvival:astral_spin",
+		"dragonsurvival:astral_magic",
+		"dragonsurvival:manifold_talons",
+		"dragonsurvival:astral_immunity",
+		"dragonsurvival:astral_breath",
+		"dragonsurvival:personal_wyrmhole",
+		"dragonsurvival:singularity",
+		"dragonsurvival:energy_siphon",
+		"dragonsurvival:wyrmhole",
+		
+        "dragonsurvival:rock_riding",
+        "dragonsurvival:rock_spin",
+
+		"dragonsurvival:become_bigger",
+		"dragonsurvival:become_smaller"
+	]
+}

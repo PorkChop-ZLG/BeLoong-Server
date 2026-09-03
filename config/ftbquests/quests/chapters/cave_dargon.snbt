@@ -1,0 +1,1321 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "cave_dargon"
+	group: "0476E1FA2E206D30"
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
+	icon: {
+		id: "dragonsurvival:cave_full_icon"
+	}
+	id: "22143E6BF4F1DBAD"
+	images: [
+		{
+			height: 6.0d
+			image: "kubejs:textures/task/cave_dragon.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			height: 9.0d
+			image: "kubejs:textures/task/cave_banner_02.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 0.0d
+			y: -25.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "dragonsurvival:textures/gui/custom/stage/cave/newborn_stage_hover.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5AAE0970AABAF89B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42C4E61279CE15B1"
+				table_id: 1222056859089637561L
+				type: "random"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				advancement: "dragonsurvival:cave/be_dragon"
+				criterion: ""
+				id: "6B9B423914EAD62E"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5AAE0970AABAF89B"]
+			id: "0BFBF916B58BF952"
+			rewards: [
+				{
+					count: 8
+					id: "68F47BD4653CF790"
+					item: {
+						count: 1
+						id: "dragonsurvival:heart_element"
+					}
+					type: "item"
+				}
+				{
+					id: "5153CCF814727463"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "2B053708A783E6CE"
+					item: { count: 1, id: "dragonsurvival:charred_meat" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "135D37AFB41891DE"
+					item: { count: 1, id: "dragonsurvival:charred_vegetable" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7C5A7E359A59896D"
+					item: { count: 1, id: "dragonsurvival:charred_mushroom" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0038FDC02DD0FFD1"
+					item: { count: 1, id: "dragonsurvival:charred_seafood" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["24A1E8B804776D1F"]
+			id: "68F38201DF496DA9"
+			optional: true
+			rewards: [{
+				id: "5B56C6E64AE3B027"
+				item: {
+					count: 1
+					id: "dragonsurvival:elder_dragon_heart"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "50C0260506E2FDC6"
+				item: { count: 1, id: "dragonsurvival:cave_source_of_magic" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["24A1E8B804776D1F"]
+			id: "0014213DE61FC595"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "28867F55A655D16D"
+				item: {
+					count: 1
+					id: "dragonsurvival:cave_dragon_treat"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "56F31CDBE24FFACC"
+					item: { count: 1, id: "dragonsurvival:cave_dragon_door" }
+					type: "item"
+				}
+				{
+					id: "0AB293DE30931688"
+					item: { count: 1, id: "dragonsurvival:small_cave_dragon_door" }
+					type: "item"
+				}
+				{
+					id: "694F23BE0A810EB9"
+					item: { count: 1, id: "dragonsurvival:cave_dragon_pressure_plate" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"5DB104CFE665CC09"
+				"37794577F6B10689"
+				"680E37E83464BEE6"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "dragonsurvival:item/cave_full_icon"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "508986FA5D56C11E"
+			rewards: [
+				{
+					id: "3991ECB51AABDD9E"
+					type: "xp_levels"
+					xp_levels: 30
+				}
+				{
+					id: "37F90726AA643DC8"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"extra\":[{\"color\":\"red\",\"italic\":false,\"text\":\"洞穴龙毕业证\"}],\"text\":\"\"}"
+							"minecraft:lore": ["{\"extra\":[{\"italic\":false,\"text\":\"恭喜你完成了洞穴龙的支线任务！\"}],\"text\":\"\"}"]
+							"minecraft:rarity": "epic"
+						}
+						count: 1
+						id: "dragonsurvival:cave_full_icon"
+					}
+					type: "item"
+				}
+				{
+					id: "0674E240B650E069"
+					item: {
+						count: 1
+						id: "kubejs:progenitor_dragon_power"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "214A8FA69606C98D"
+					table_id: 1222056859089637561L
+					type: "choice"
+				}
+			]
+			shape: "octagon"
+			size: 3.0d
+			tasks: [
+				{
+					advancement: "dragonsurvival:cave/be_progenitor"
+					criterion: ""
+					id: "086D0C3FD730E160"
+					type: "advancement"
+				}
+				{
+					advancement: "darkdoppelganger:kill"
+					criterion: ""
+					id: "481F6781CA8C9E22"
+					type: "advancement"
+				}
+				{
+					id: "16DEA379F3C6FCEF"
+					item: { count: 1, id: "kubejs:progenitor_dragon_scale" }
+					type: "item"
+				}
+				{
+					id: "3A2729292B4BE01B"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["508986FA5D56C11E"]
+			id: "24BCC3403F50D4C8"
+			optional: true
+			rewards: [{
+				id: "2AE66A703919C39E"
+				item: {
+					components: {
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "darkdoppelganger:doppel_portal"
+								index: 0
+								level: 1
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 1b
+							spellWheel: 1b
+						}
+					}
+					count: 1
+					id: "darkdoppelganger:doppelganger_ring"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: true
+					id: "1BEC4B0980C8CE8E"
+					item: { count: 1, id: "darkdoppelganger:elder_necklace" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "5A9574D4B3C36B63"
+					item: { count: 1, id: "darkdoppelganger:summons_necklace" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"0BFBF916B58BF952"
+				"4E5621A393AE202A"
+				"309615294A70B9E9"
+				"74B48A026628E827"
+				"067D32B1531E153F"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "dragonsurvival:textures/gui/custom/stage/cave/young_stage_hover.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "24A1E8B804776D1F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2067E354E805B399"
+				table_id: 1222056859089637561L
+				type: "random"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [
+				{
+					advancement: "dragonsurvival:cave/be_young"
+					criterion: ""
+					id: "24BDDD191342AB6D"
+					type: "advancement"
+				}
+				{
+					id: "157D3B0713B5E420"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"072FD241CD272F4C"
+				"3753EB478219DC26"
+				"75439ACB199C6BBA"
+				"170C5452183F9D7E"
+				"12F9EDC857BB2555"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "dragonsurvival:textures/gui/custom/stage/cave/adult_stage_hover.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "620D2C27E39DACD0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "507CC8798955592B"
+				table_id: 1222056859089637561L
+				type: "random"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [
+				{
+					advancement: "dragonsurvival:cave/be_adult"
+					criterion: ""
+					id: "4D19E4253764729D"
+					type: "advancement"
+				}
+				{
+					id: "5B6D482CB9AB15D4"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"67DC6EC2B82FCFB1"
+				"25492A56F5CD9CC3"
+				"788F9A70AD8AE1C7"
+				"5290F30C84D09FDE"
+				"2FEE9B22743CCCBC"
+			]
+			dependency_requirement: "one_completed"
+			hide_lock_icon: true
+			icon: {
+				components: {
+					"ftbquests:icon": "dragonsurvival:textures/gui/custom/stage/cave/ancient_stage_hover.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "22DFEA6E1E1AE527"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "322169C462CA9834"
+				table_id: 1222056859089637561L
+				type: "random"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [
+				{
+					advancement: "dragonsurvival:cave/be_old_dragon"
+					criterion: ""
+					id: "5E83751040A7E7D6"
+					type: "advancement"
+				}
+				{
+					id: "4D2496241405E513"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"4A99ADF6D98D8013"
+				"053BA563D0DBF380"
+				"78411669AF1FD737"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				components: {
+					"ftbquests:icon": "dragonsurvival:item/cave_icon"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "46A3CDDB1A15D9FE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0DC1CA35708E4BC3"
+				table_id: 1222056859089637561L
+				type: "random"
+			}]
+			shape: "pentagon"
+			size: 3.0d
+			tasks: [
+				{
+					advancement: "dragonsurvival:cave/be_archean"
+					criterion: ""
+					id: "36DA2386C01615F1"
+					type: "advancement"
+				}
+				{
+					id: "13DD4C3975B94C70"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["5AAE0970AABAF89B"]
+			id: "309615294A70B9E9"
+			optional: true
+			rewards: [
+				{
+					count: 7
+					id: "3F0D52A900071B12"
+					item: {
+						count: 1
+						id: "dragonsurvival:heart_element"
+					}
+					type: "item"
+				}
+				{
+					id: "4934D1134BDF7EF1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:sandstone_stairs"
+				}
+				id: "631B845F56B19CFA"
+				structure: "betterdeserttemples:desert_temple"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5AAE0970AABAF89B"]
+			id: "067D32B1531E153F"
+			optional: true
+			rewards: [
+				{
+					count: 7
+					id: "098BA0C60C43B0DD"
+					item: {
+						count: 1
+						id: "dragonsurvival:heart_element"
+					}
+					type: "item"
+				}
+				{
+					id: "66AC96A4F69179E6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				entity: "minecraft:husk"
+				icon: {
+					id: "minecraft:husk_spawn_egg"
+				}
+				id: "5A005776CEB1DDDE"
+				type: "kill"
+				value: 10L
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5AAE0970AABAF89B"]
+			id: "4E5621A393AE202A"
+			optional: true
+			rewards: [
+				{
+					count: 7
+					id: "2C3CEE318542F7B0"
+					item: {
+						count: 1
+						id: "dragonsurvival:heart_element"
+					}
+					type: "item"
+				}
+				{
+					id: "7ED4AF8676701A14"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				biome: "minecraft:desert"
+				icon: {
+					id: "minecraft:sand"
+				}
+				id: "3696CD7CE8CF19E7"
+				type: "biome"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5AAE0970AABAF89B"]
+			id: "74B48A026628E827"
+			optional: true
+			rewards: [
+				{
+					count: 7
+					id: "33F2567B57D984B6"
+					item: {
+						count: 1
+						id: "dragonsurvival:heart_element"
+					}
+					type: "item"
+				}
+				{
+					id: "4DCFD1D4CAD09D22"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:cactus"
+				}
+				id: "184DE056A62DEC82"
+				observation_type: "block"
+				observe_type: 0
+				timer: 100L
+				to_observe: "minecraft:cactus"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["24A1E8B804776D1F"]
+			id: "12F9EDC857BB2555"
+			rewards: [
+				{
+					count: 8
+					id: "13F0CA86C90A263B"
+					item: {
+						count: 1
+						id: "dragonsurvival:weak_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "230BD9E02B4659D9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "2F61D0E80067A7DF"
+					item: { count: 1, id: "dragonsurvival:charged_coal" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7FE46DFD4C0248C7"
+					item: { count: 1, id: "dragonsurvival:charged_soup" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "127B0931E058ADF0"
+					item: { count: 1, id: "dragonsurvival:hot_dragon_rod" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7F9B6AE0122E423D"
+					item: { count: 1, id: "dragonsurvival:explosive_copper" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "491C07FD5E57A1EA"
+					item: { count: 1, id: "dragonsurvival:quartz_explosive_copper" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "789687F88AC421C3"
+					item: { count: 1, id: "dragonsurvival:double_quartz" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "314990CF677EBBC0"
+					item: { count: 1, id: "dragonsurvival:cave_dragon_treat" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["24A1E8B804776D1F"]
+			icon: {
+				id: "regions_unexplored:brimwood_log_magma"
+			}
+			id: "072FD241CD272F4C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2550D77646F0E33C"
+					item: {
+						count: 1
+						id: "dragonsurvival:weak_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "4B0C4BCC85A36A30"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				biome: "regions_unexplored:infernal_holt"
+				icon: {
+					id: "regions_unexplored:brimwood_log_magma"
+				}
+				id: "4BFCA5A9732A056A"
+				type: "biome"
+			}]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["24A1E8B804776D1F"]
+			id: "170C5452183F9D7E"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "785D2F72D5DE6F98"
+					item: {
+						count: 1
+						id: "dragonsurvival:weak_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "6323758B8042C2DF"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "iceandfire:fire_lily"
+				}
+				id: "1D999AE40313D0FD"
+				observation_type: "block"
+				observe_type: 0
+				timer: 100L
+				to_observe: "iceandfire:fire_lily"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["24A1E8B804776D1F"]
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "3753EB478219DC26"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "63B7825C8C755827"
+					item: {
+						count: 1
+						id: "dragonsurvival:weak_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "187785962665A306"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "minecraft:crying_obsidian"
+				}
+				id: "151BE4C7F079FC69"
+				structure: "irons_spellbooks:ancient_battleground"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["24A1E8B804776D1F"]
+			icon: {
+				id: "irons_spellbooks:keeper_spawn_egg"
+			}
+			id: "75439ACB199C6BBA"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "139EDE82C905AC82"
+					item: {
+						count: 1
+						id: "dragonsurvival:weak_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "64B7F20C814C9008"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			tasks: [{
+				entity: "irons_spellbooks:citadel_keeper"
+				id: "74493384C03DBC5D"
+				type: "kill"
+				value: 5L
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["620D2C27E39DACD0"]
+			icon: {
+				id: "twilightforest:mangrove_sapling"
+			}
+			id: "67DC6EC2B82FCFB1"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "51C24E11FA68B91C"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "5EEB2DE18A98DB63"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				biome: "twilightforest:swamp"
+				icon: {
+					id: "twilightforest:mangrove_sapling"
+				}
+				id: "07359EEE40593E3E"
+				type: "biome"
+			}]
+			x: -1.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["620D2C27E39DACD0"]
+			icon: {
+				id: "twilightforest:huge_water_lily"
+			}
+			id: "788F9A70AD8AE1C7"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "640FCB3752CBE753"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "6FEEC9AF240BC972"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "twilightforest:huge_water_lily"
+				}
+				id: "11640C3CFC9F4855"
+				observation_type: "block"
+				observe_type: 0
+				timer: 100L
+				to_observe: "twilightforest:huge_water_lily"
+				type: "observation"
+			}]
+			x: -1.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["620D2C27E39DACD0"]
+			icon: {
+				id: "twilightforest:maze_map"
+			}
+			id: "2FEE9B22743CCCBC"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "2C18271232724079"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "56F4DD7340588A68"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "twilightforest:maze_map"
+				}
+				id: "796ABC997DB4DD90"
+				structure: "twilightforest:labyrinth"
+				type: "structure"
+			}]
+			x: 1.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["620D2C27E39DACD0"]
+			icon: {
+				id: "twilightforest:fire_beetle_spawn_egg"
+			}
+			id: "25492A56F5CD9CC3"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "3759E994CFE2B460"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "5C52B93AE5093B55"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				entity: "twilightforest:fire_beetle"
+				id: "13913D790DA35645"
+				type: "kill"
+				value: 10L
+			}]
+			x: 1.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["620D2C27E39DACD0"]
+			id: "5290F30C84D09FDE"
+			rewards: [
+				{
+					count: 8
+					id: "375B3F35873C2376"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "2CD9C93F200F9455"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			tasks: [{
+				advancement: "dragonsurvival:cave/master_all_passives"
+				criterion: ""
+				id: "48412C04CAC0C2CF"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["22DFEA6E1E1AE527"]
+			icon: {
+				id: "bosses_of_mass_destruction:blazing_eye"
+			}
+			id: "053BA563D0DBF380"
+			rewards: [
+				{
+					id: "415FF04095ECE08B"
+					item: {
+						count: 1
+						id: "kubejs:cave_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "534615DC14679CB5"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 48
+					id: "57C2347B55DBFA1A"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "bosses_of_mass_destruction:nether/gauntlet_defeat"
+					criterion: ""
+					id: "12CCE7951779BAA6"
+					type: "advancement"
+				}
+				{
+					consume_items: true
+					id: "70A06272DBA340C5"
+					item: { count: 1, id: "bosses_of_mass_destruction:blazing_eye" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "2C50BAF29A1CAD15"
+					item: { count: 1, id: "minecraft:ancient_debris" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["46A3CDDB1A15D9FE"]
+			icon: {
+				id: "cataclysm:the_incinerator"
+			}
+			id: "37794577F6B10689"
+			rewards: [
+				{
+					count: 12
+					id: "19B82F6498A77D75"
+					item: {
+						count: 1
+						id: "kubejs:cave_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "5153A76D39B8D0A4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_ignis"
+					criterion: ""
+					id: "51782CE696F58814"
+					type: "advancement"
+				}
+				{
+					consume_items: true
+					id: "3832B0C71B150138"
+					item: { count: 1, id: "cataclysm:ignitium_ingot" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7B7F481169D70984"
+					item: { count: 1, id: "cataclysm:music_disc_ignis" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["22DFEA6E1E1AE527"]
+			id: "4A99ADF6D98D8013"
+			optional: true
+			rewards: [
+				{
+					id: "0DD99E638B78E41E"
+					item: {
+						count: 1
+						id: "kubejs:cave_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "747DE318EC13EF20"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 24
+					id: "433BB881F4F6827D"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragonsurvival:cave/swim_in_lava"
+					criterion: ""
+					id: "0B4D67879B4DAD48"
+					type: "advancement"
+				}
+				{
+					advancement: "dragonsurvival:cave/diamonds_in_lava"
+					criterion: ""
+					id: "02A675E666555F53"
+					type: "advancement"
+				}
+				{
+					advancement: "dragonsurvival:cave/go_home"
+					criterion: ""
+					id: "4EB777AAFC620067"
+					type: "advancement"
+				}
+				{
+					advancement: "dragonsurvival:cave/rock_eater"
+					criterion: ""
+					id: "48804603EA4D4D28"
+					type: "advancement"
+				}
+				{
+					advancement: "dragonsurvival:cave/water_safety"
+					criterion: ""
+					id: "5C2546EBA7D75635"
+					type: "advancement"
+				}
+			]
+			x: -1.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["46A3CDDB1A15D9FE"]
+			id: "680E37E83464BEE6"
+			optional: true
+			rewards: [
+				{
+					count: 9
+					id: "56C1A39B3206F663"
+					item: {
+						count: 1
+						id: "kubejs:cave_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "1A718C2367EC8D7F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					advancement: "netherdepthsupgrade:main/craft_lava_fishing_rod"
+					criterion: ""
+					id: "6415CAA44C984721"
+					type: "advancement"
+				}
+				{
+					advancement: "netherdepthsupgrade:main/lava_fishing_master"
+					criterion: ""
+					id: "6B966DA7EBA9D7C6"
+					type: "advancement"
+				}
+				{
+					advancement: "netherdepthsupgrade:main/place_lava_glass"
+					criterion: ""
+					id: "7B53A1B7F48AFB79"
+					type: "advancement"
+				}
+				{
+					advancement: "netherdepthsupgrade:main/filled_soulsucker_bucket"
+					criterion: ""
+					id: "1A67ED90E2FCE369"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["22DFEA6E1E1AE527"]
+			id: "78411669AF1FD737"
+			optional: true
+			rewards: [
+				{
+					id: "77721B4C55EA23D6"
+					item: {
+						count: 1
+						id: "kubejs:cave_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "50B0CE5F8BE9BDBB"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					count: 24
+					id: "107D7220B1C1A811"
+					item: {
+						count: 1
+						id: "dragonsurvival:elder_dragon_heart"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "0ABB7125DE31A488"
+					item: { count: 1, id: "netherdepthsupgrade:lava_pufferfish_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4EE191B448DD0172"
+					item: { count: 1, id: "netherdepthsupgrade:obsidianfish_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "2F5C47E91B501721"
+					item: { count: 1, id: "netherdepthsupgrade:searing_cod_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "29CF9D82638D1D4A"
+					item: { count: 1, id: "netherdepthsupgrade:bonefish_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "36FADE3C5DA13945"
+					item: { count: 1, id: "netherdepthsupgrade:wither_bonefish_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "02A8F50211A8DB60"
+					item: { count: 1, id: "netherdepthsupgrade:blazefish_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "2D361BC3EF0FEAF4"
+					item: { count: 1, id: "netherdepthsupgrade:magmacubefish_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "2C179BBBEF3365A5"
+					item: { count: 1, id: "netherdepthsupgrade:glowdine_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7C7728D13C6FE948"
+					item: { count: 1, id: "netherdepthsupgrade:soulsucker_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4FF679B1BFD97A43"
+					item: { count: 1, id: "netherdepthsupgrade:fortress_grouper_bucket" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "52793738C3B3BB6B"
+					item: { count: 1, id: "netherdepthsupgrade:eyeball_fish_bucket" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 17.5d
+		}
+		{
+			dependencies: ["46A3CDDB1A15D9FE"]
+			id: "5DB104CFE665CC09"
+			optional: true
+			rewards: [
+				{
+					count: 9
+					id: "19CD3B996C23CA73"
+					item: {
+						count: 1
+						id: "kubejs:cave_dragon_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "3DAAAE42EAE41F25"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [
+				{
+					biome: "regions_unexplored:outback"
+					icon: {
+						id: "minecraft:red_sand"
+					}
+					id: "6E4F74EE5E476035"
+					type: "biome"
+				}
+				{
+					biome: "regions_unexplored:saguaro_desert"
+					icon: {
+						id: "regions_unexplored:saguaro_cactus"
+					}
+					id: "38008EA49E208457"
+					type: "biome"
+				}
+				{
+					biome: "regions_unexplored:joshua_desert"
+					icon: {
+						id: "regions_unexplored:joshua_shrub"
+					}
+					id: "135AC0DF7E7ECC3D"
+					type: "biome"
+				}
+				{
+					biome: "eternal_starlight:crystallized_desert"
+					icon: {
+						id: "eternal_starlight:twilight_sand"
+					}
+					id: "3B9C60F2900428D3"
+					type: "biome"
+				}
+				{
+					icon: {
+						id: "minecraft:chest_minecart"
+					}
+					id: "12817406A3D592BC"
+					structure: "dungeons_arise:mining_complex"
+					type: "structure"
+				}
+				{
+					icon: {
+						id: "minecraft:copper_grate"
+					}
+					id: "27AC32F0D7060904"
+					structure: "dungeons_arise:mechanical_nest"
+					type: "structure"
+				}
+				{
+					icon: {
+						id: "minecraft:bone_block"
+					}
+					id: "010CF990F7531827"
+					structure: "dungeons_arise:ceryneian_hind"
+					type: "structure"
+				}
+			]
+			x: -1.5d
+			y: 22.5d
+		}
+	]
+}

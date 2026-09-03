@@ -1,0 +1,47 @@
+{
+  "parent": "dragonsurvival:sea/be_archean",
+  "criteria": {
+    "progenitor": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "dragonsurvival:dragon_predicate",
+                "dragon_species": "dragonsurvival:sea_dragon",
+                "stage_specific": {
+                  "dragon_stage": "dragonsurvival:sea_progenitor"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "dragonsurvival:be_dragon"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "dragonsurvival.advancement.sea/be_progenitor_dragon.desc"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "dragonsurvival:sea_full_icon"
+    },
+    "title": {
+      "translate": "dragonsurvival.advancement.sea/be_progenitor_dragon"
+    }
+  },
+  "requirements": [
+    [
+      "progenitor"
+    ]
+  ],
+  "rewards": {
+    "experience": 1200
+  },
+  "sends_telemetry_event": true
+}
