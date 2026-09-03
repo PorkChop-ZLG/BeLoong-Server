@@ -1,0 +1,64 @@
+# ---- GitHub 忽略文件夹 ----
+.claude/
+.git/
+.github/
+.idea/
+.mixin.out/
+.probe/
+.vscode/
+BeLoong-natives/
+cache/
+crash-reports/
+CustomSkinLoader/
+data/
+datapacks/
+debug/
+defaultconfigs/
+downloads/
+dragon-survival/
+dynamic-resource-pack-cache/
+fancymenu_data/
+local/
+logs/
+patchouli_books/
+PCL/
+resourcepacks/
+saves/
+screenshots/
+slideshow/
+tlm_custom_pack/
+xaero/
+XaeroWaypoints_BACKUP240807/
+
+# ---- GitHub 忽略文件 ----
+command_history.txt
+defaultoptions.journal.json
+emi.json
+ops.json
+patchouli_data.json
+servers.dat
+usercache.json
+usernamecache.json
+
+# ---- 忽略部分 kubejs 文件 ----
+kubejs/mcdoc/
+kubejs/spyglass/
+kubejs/spyglass.json
+# ---- 反向追踪 kubejs/data 文件夹 ----
+!kubejs/data/
+
+# ---- 仅追踪部分 config ----
+# 以下配置文件会实时更新，所以忽略
+config/asyncparticles/asyncparticles-mixin.properties
+config/fabric/indigo-renderer.properties
+config/worldedit/worldedit.properties
+
+config/fsweep.properties
+config/fsweep-server.properties
+config/ftbchunks-client.snbt
+config/iris.properties
+config/packetfixer.properties
+
+# ---- 忽略的文件扩展名 ----
+.probe
+.log
