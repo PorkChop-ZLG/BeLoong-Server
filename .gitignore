@@ -59,6 +59,13 @@ config/ftbchunks-client.snbt
 config/iris.properties
 config/packetfixer.properties
 
+
+# ---- 忽略含密钥的配置（切勿提交）----
+# GeneralFeedback 模组的 example.json 内含 GitHub PAT 明文，曾导致 GitHub 拒绝提交。
+# 该模组为客户端模组，服务端未安装，此目录对服务端无用，故整体忽略。
+# 另：config/generalfeedback_config.toml 不含密钥，继续跟踪。
+config/GeneralFeedback/
+
 # ---- 忽略的文件扩展名 ----
 .probe
 .log
