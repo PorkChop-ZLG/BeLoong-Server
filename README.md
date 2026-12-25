@@ -1,10 +1,17 @@
-# 『化龍』整合包官方服务端
+# 『化龍』1.4.1 官方服务端
 
-『化龍』整合包配套的 Minecraft 服务端，基于 Minecraft 1.21.1 / NeoForge。
+配套『化龍』1.4.1 客户端，使用 Minecraft 1.21.1、NeoForge 21.1.268 和 Java 21。
 
 ## 整合包项目地址
 
-https://github.com/PorkChop-ZLG/BeLoong
+[『化龍』整合包项目](https://github.com/PorkChop-ZLG/BeLoong)
+
+## 开服前
+
+1. 解压到独立目录，确认 `java -version` 显示 Java 21。请先阅读并同意 [Minecraft EULA](https://aka.ms/MinecraftEULA)。
+2. 在 `user_jvm_args.txt` 中按机器内存设置堆上限，例如单独添加一行 `-Xmx6G`。以 `#` 开头的示例不会生效。
+3. 默认配置是 `online-mode=false`，自选的认证模组未启用。开放外网前请配置玩家身份验证。已有世界切换认证方式前请备份并核对玩家数据。
+4. 从旧版升级时，先停服并备份完整目录，在副本中迁移世界和服主设置。使用新包整套模组、脚本和运行库，避免留下旧版 JAR。保留 `template` 目录，它提供龙宫维度的地图。
 
 ## 使用方式
 
@@ -18,22 +25,23 @@ run.bat
 
 ### Linux
 
-在服务端根目录运行：
+在服务端根目录运行以下命令。首次解压后如没有执行权限，请先运行 `chmod +x run.sh`。
 
 ```bash
-./run.sh
+./run.sh nogui
 ```
 
-> 需要 Java 21 或更高版本。内存等 JVM 参数可在 `user_jvm_args.txt` 中调整。
+控制台出现 `Done` 后，使用同版本客户端连接。关闭服务端时在控制台输入 `stop` 并等待存档完成。
+
+六个自选模组默认关闭。需要时请先阅读 [自选模组说明](mods/自选模组/README.txt)，停服后再将选中的 JAR 移到 `mods` 根目录。
 
 ## 目录结构
 
 | 目录 | 作用 |
 | --- | --- |
 | config | 模组配置文件 |
-| hotai | Hotai 模组的魔改文件 |
-| kubejs | KubeJS 模组的魔改文件 |
+| kubejs | 注册脚本、配方、掉落、结构、NPC 剧情和教学数据 |
 | ldlib2 | 商店系统 |
 | libraries | 运行库 |
 | mods | 模组列表 |
-| template | 龙宫固定地图模版 |
+| template | 龙宫固定地图模板 |

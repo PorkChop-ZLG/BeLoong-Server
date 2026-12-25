@@ -2,61 +2,127 @@
   "type": "minecraft:chest",
   "pools": [
     {
-      "rolls": {
-        "min": 1,
-        "max": 4
-      },
-      "bonus_rolls": 0,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:netherite_scrap",
-          "weight": 90,
-          "quality": 1
-        },
-        {
-          "type": "minecraft:item",
-          "name": "dragonsurvival:elder_dragon_heart",
-          "weight": 10,
-          "quality": 1
-        }
-      ]
-    },
-    {
       "rolls": 1,
+      "bonus_rolls": 0,
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.5
+          "chance": 0.25
         }
       ],
       "entries": [
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
-          "name": "dragonsurvival:hunter_partisan_diamond",
-          "weight": 80
+          "name": "dragonsurvival:light_key"
         },
         {
           "type": "minecraft:item",
+          "name": "minecraft:emerald",
           "functions": [
             {
-              "function": "minecraft:enchant_randomly",
-              "options": "#minecraft:on_random_loot"
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 8
+              }
             }
-          ],
-          "name": "dragonsurvival:hunter_partisan_netherite",
-          "weight": 20
+          ]
         }
       ]
     },
     {
-      "rolls": 5,
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_ingot",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 0,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dragonsurvival:heart_element",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonsurvival:weak_dragon_heart",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 0,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 2,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "iceandfire:dragonarmor_silver_head"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "iceandfire:dragonarmor_silver_neck"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "iceandfire:dragonarmor_silver_body"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "iceandfire:dragonarmor_silver_tail"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
@@ -68,16 +134,6 @@
             }
           ],
           "name": "minecraft:book"
-        }
-      ]
-    },
-    {
-      "rolls": 5,
-      "bonus_rolls": 0,
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "value": "dragonsurvival:chests/dragon_chest_loot"
         }
       ]
     },

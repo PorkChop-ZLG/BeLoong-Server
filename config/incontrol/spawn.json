@@ -1,10 +1,13 @@
 [
   {
-    "mob": "minecraft:ender_dragon",
+    "mob": "mowziesmobs:elokosa_follower_howler",
     "when": "onjoin",
-    "result": "allow",
-    "healthadd": 1800,
-    "damageadd": 100
+    "result": "deny"
+  },
+  {
+    "mob": "mowziesmobs:elokosa_howler",
+    "when": "onjoin",
+    "result": "deny"
   },
   {
     "mob": "minecraft:wither",
@@ -12,58 +15,5 @@
     "result": "allow",
     "healthadd": 300,
     "damageadd": 60
-  },
-  {
-    "mob": "twilightforest:naga",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1000,
-    "damageset": 24
-  },
-  {
-    "mob": "twilightforest:lich",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1200,
-    "damageset": 24
-  },
-  {
-    "mob": "twilightforest:minoshroom",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 800,
-    "damageset": 31
-  },
-  {
-    "mob": "twilightforest:hydra",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1800
-  },
-  {
-    "mob": "twilightforest:knight_phantom",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 100
-  },
-  {
-    "mob": "twilightforest:ur_ghast",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1600
-  },
-  {
-    "mob": "twilightforest:alpha_yeti",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1000,
-    "damageset": 10
-  },
-  {
-    "mob": "twilightforest:snow_queen",
-    "when": "onjoin",
-    "result": "allow",
-    "healthset": 1700,
-    "damageset": 60
   }
 ]
