@@ -476,6 +476,14 @@
 					type: "xp_levels"
 					xp_levels: 3
 				}
+				{
+					id: "09AB6509B0C9A220"
+					item: {
+						count: 1
+						id: "twilightforest:gold_minotaur_axe"
+					}
+					type: "item"
+				}
 			]
 			tasks: [{
 				advancement: "twilightforest:progress_labyrinth"
@@ -867,6 +875,17 @@
 					item: {
 						count: 1
 						id: "xfws_swords:meowmere"
+					}
+					type: "item"
+				}
+				{
+					id: "035FF33BB5454732"
+					item: {
+						components: {
+							"beloong:essence_skill": "beloong:execute"
+						}
+						count: 1
+						id: "beloong:dark_essence"
 					}
 					type: "item"
 				}

@@ -6,7 +6,6 @@
 服端标配,,【服务器】[氪] krypton_fnp-neoforge-1.21.1-0.2.27-1.21.1.jar,保留服端标配,,,【服务器】[氪] krypton_fnp-neoforge-1.21.1-0.2.27-1.21.1.jar
 服端标配,,【服务器】[列表标语] minimotd-neoforge-mc1.21.1-2.1.3.jar,保留服端标配,,,【服务器】[列表标语] minimotd-neoforge-mc1.21.1-2.1.3.jar
 服端标配,,【服务器】[玩家列表] TAB v5.2.1 1.20.5 - 1.21.1.jar,保留服端标配,,,【服务器】[玩家列表] TAB v5.2.1 1.20.5 - 1.21.1.jar
-无,,,新增服端补丁,,独立服延迟解析 12 个接收端处理器，原模组及客户端不变。,【服务器】[机械龙兼容] beloong_mechanical_fix-1.0.0.jar
 自选,[DLC] DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar.disabled,自选模组/【服务器】[遥远的地平线] DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar,自选,[DLC] DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar.disabled,自选目录使用 .jar。,自选模组/【服务器】[遥远的地平线] DistantHorizons-3.2.0-b-1.21.1-fabric-neoforge.jar
 自选,[DLC] c2me-neoforge-mc1.21.1-0.4.0-alpha.0.120.jar.disabled,自选模组/【服务器】[区块加载优化] c2me-neoforge-mc1.21.1-0.4.0-alpha.0.120.jar,自选,[DLC] c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar.disabled,自选目录使用 .jar。,自选模组/【服务器】[区块加载优化] c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar
 自选,[DLC] ysm-2.6.5-neoforge+mc1.21.1-release.jar.disabled,自选模组/【服务器】[是，史蒂夫模型] ysm-2.6.5-neoforge+mc1.21.1-release.jar,自选,[DLC] ysm-2.6.5-neoforge+mc1.21.1-release.jar.disabled,原版 ZIP 为 disabled，解压目录已启用。服端仍放自选。 自选目录使用 .jar。,自选模组/【服务器】[是，史蒂夫模型] ysm-2.6.5-neoforge+mc1.21.1-release.jar
@@ -33,7 +32,7 @@
 同步,[冰火传说社区版] iceandfire-2.1.3.jar,[冰火传说社区版] iceandfire-2.1.3.jar,替换主目录文件,[冰火传说社区版] IceAndFireCE-1.21.1-neoforge-2.2.3.jar,文件已更名，modId 仍为 iceandfire。,[冰火传说社区版] IceAndFireCE-1.21.1-neoforge-2.2.3.jar
 服端替换,[对话框] chatbox-neoforge-1.21.1-1.1.5.jar,chatbox-neoforge-1.21.1-1.1.5-fix.jar,替换主目录文件,[对话框] chatbox-neoforge-1.21.1-1.1.6.4.jar,1.4 服务端有专用修复版。1.4.1 核心要求至少 1.1.6.4，移除旧 fix。,[对话框] chatbox-neoforge-1.21.1-1.1.6.4.jar
 同步,[灾变] L_Ender's Cataclysm 1.21.1-3.33.jar,[灾变] L_Ender's Cataclysm 1.21.1-3.33.jar,替换主目录文件,[灾变] L_Ender's Cataclysm 1.21.1-3.33.jar,同名不同内容，按 1.4.1 文件替换。,[灾变] L_Ender's Cataclysm 1.21.1-3.33.jar
-同步,beloong-0.10.1.jar,beloong-0.10.1.jar,替换主目录文件,beloong-1.1.8.jar,与 ChatBox、剧情数据、龙宫模板一起验证。,beloong-1.1.8.jar
+同步,beloong-0.10.1.jar,beloong-0.10.1.jar,替换主目录文件,beloong-1.1.9.jar,与 ChatBox、剧情数据、龙宫模板一起验证。,beloong-1.1.9.jar
 同步,【结构】ctov-3.6.3.jar,【结构】ctov-3.6.3.jar,替换主目录文件,【结构】neoforge-ctov-1.21.1-3.6.4.jar,文件已更名，modId 仍为 ctov。,【结构】neoforge-ctov-1.21.1-3.6.4.jar
 同步,[FTB任务] ftb-quests-neoforge-2101.1.34.jar,[FTB任务] ftb-quests-neoforge-2101.1.34.jar,替换主目录文件,[FTB任务] ftb-quests-neoforge-2101.1.39.jar,,[FTB任务] ftb-quests-neoforge-2101.1.39.jar
 同步,【前置】ftb-xmod-compat-neoforge-21.1.10.jar,【前置】ftb-xmod-compat-neoforge-21.1.10.jar,替换主目录文件,[FTB兼容] ftb-xmod-compat-neoforge-21.1.14.jar,,[FTB兼容] ftb-xmod-compat-neoforge-21.1.14.jar
@@ -67,7 +66,7 @@
 同步,[龙之生存：冰焰龙] frostfire_dragon-1.6.0.jar,[龙之生存：冰焰龙] frostfire_dragon-1.6.0.jar,替换主目录文件,[龙之生存：冰焰龙] frostfire_dragon-1.9.0.jar,,[龙之生存：冰焰龙] frostfire_dragon-1.9.0.jar
 同步,[龙之生存：夜煞] ds_night_striker_addon-1.0.3-neoforge-1.21.1.jar,[龙之生存：夜煞] ds_night_striker_addon-1.0.3-neoforge-1.21.1.jar,替换主目录文件,[龙之生存：夜煞] ds_night_striker_addon-1.0.4-neoforge-1.21.1.jar,,[龙之生存：夜煞] ds_night_striker_addon-1.0.4-neoforge-1.21.1.jar
 同步,[龙之生存：星辰龙] star_dragon-2.0.8.jar,[龙之生存：星辰龙] star_dragon-2.0.8.jar,替换主目录文件,[龙之生存：星辰龙] star_dragon-2.4.2.jar,,[龙之生存：星辰龙] star_dragon-2.4.2.jar
-同步,[龙之生存：机械龙] annihilator_type_a-1.1.3.jar,[龙之生存：机械龙] annihilator_type_a-1.1.3.jar,替换主目录文件,[龙之生存：机械龙] annihilator_type_a-1.2.9.jar,保留 1.2.9 原版，随服另带机械龙兼容补丁。,[龙之生存：机械龙] annihilator_type_a-1.2.9.jar
+同步,[龙之生存：机械龙] annihilator_type_a-1.1.3.jar,[龙之生存：机械龙] annihilator_type_a-1.1.3.jar,替换主目录文件,[龙之生存：机械龙] annihilator_type_a-1.3.0.jar,上游已修复独立服启动问题，移除旧版机械龙兼容补丁。,[龙之生存：机械龙] annihilator_type_a-1.3.0.jar
 同步,[龙之生存：翼麒麟] wing_kirin-3.0.1.jar,[龙之生存：翼麒麟] wing_kirin-3.0.1.jar,替换主目录文件,[龙之生存：翼麒麟] wing_kirin-3.3.5.jar,,[龙之生存：翼麒麟] wing_kirin-3.3.5.jar
 同步,【优化】alltheleaks-1.1.13+1.21.1-neoforge.jar,【优化】alltheleaks-1.1.13+1.21.1-neoforge.jar,替换主目录文件,【优化】alltheleaks-1.1.16-1.21.1-neoforge.jar,,【优化】alltheleaks-1.1.16-1.21.1-neoforge.jar
 同步,【优化】rhenium-1.0.0+neo.jar,【优化】rhenium-1.0.0+neo.jar,替换主目录文件,【优化】rhenium-1.1.1-neo.jar,,【优化】rhenium-1.1.1-neo.jar
