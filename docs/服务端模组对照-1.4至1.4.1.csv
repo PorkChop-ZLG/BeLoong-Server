@@ -11,7 +11,7 @@
 自选,[DLC] c2me-neoforge-mc1.21.1-0.4.0-alpha.0.120.jar.disabled,自选模组/【服务器】[区块加载优化] c2me-neoforge-mc1.21.1-0.4.0-alpha.0.120.jar,自选,[DLC] c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar.disabled,自选目录使用 .jar。,自选模组/【服务器】[区块加载优化] c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar
 自选,[DLC] ysm-2.6.5-neoforge+mc1.21.1-release.jar.disabled,自选模组/【服务器】[是，史蒂夫模型] ysm-2.6.5-neoforge+mc1.21.1-release.jar,自选,[DLC] ysm-2.6.5-neoforge+mc1.21.1-release.jar.disabled,原版 ZIP 为 disabled，解压目录已启用。服端仍放自选。 自选目录使用 .jar。,自选模组/【服务器】[是，史蒂夫模型] ysm-2.6.5-neoforge+mc1.21.1-release.jar
 自选,,自选模组/【服务器】[基石清理] AtomSweep-neoforge-1.21-1.0.0.jar,自选,,,自选模组/【服务器】[基石清理] AtomSweep-neoforge-1.21-1.0.0.jar
-自选,,自选模组/【服务器】[认证防护] authshield-1.0.4.jar,自选,,,自选模组/【服务器】[认证防护] authshield-1.0.4.jar
+自选,,自选模组/【服务器】[认证防护] authshield-1.0.4.jar,自选替换,,仅服务端选装。与 AuthShield 互斥，旧密码不自动导入。,自选模组/【服务器】[龙之登录] loongauth-1.1.0.jar
 自选,[简单的语音聊天] voicechat-neoforge-1.21.1-2.6.22.jar,自选模组/【服务器】[简单的语音聊天] voicechat-neoforge-1.21.1-2.6.22.jar,自选,[简单的语音聊天] voicechat-neoforge-1.21.1-2.6.22.jar,,自选模组/【服务器】[简单的语音聊天] voicechat-neoforge-1.21.1-2.6.22.jar
 无,,,新增到主目录,[结构罗盘] ExplorersCompass-1.21.1-3.4.0-neoforge.jar,替代强化版，检查配置迁移。,[结构罗盘] ExplorersCompass-1.21.1-3.4.0-neoforge.jar
 无,,,新增到主目录,[试验假人前置修复] target_dummy_dependency_fix-1.21.1-neoforge-1.5.jar,内嵌声明 moonlight 的兼容占位包，与试验假人一起验证。,[试验假人前置修复] target_dummy_dependency_fix-1.21.1-neoforge-1.5.jar

@@ -10,8 +10,14 @@
 
 1. 解压到独立目录，确认 `java -version` 显示 Java 21。请先阅读并同意 [Minecraft EULA](https://aka.ms/MinecraftEULA)。
 2. 在 `user_jvm_args.txt` 中按机器内存设置堆上限，例如单独添加一行 `-Xmx6G`。以 `#` 开头的示例不会生效。
-3. 默认配置是 `online-mode=false`，自选的认证模组未启用。开放外网前请配置玩家身份验证。已有世界切换认证方式前请备份并核对玩家数据。
+3. 本包默认使用 `online-mode=false`，自选模组「龙之登录」未启用。开放外网前请配置玩家身份验证。
 4. 从旧版升级时，先停服并备份完整目录，在副本中迁移世界和服主设置。使用新包整套模组、脚本和运行库，避免留下旧版 JAR。保留 `template` 目录，它提供龙宫维度的地图。
+
+## 选装龙之登录（LoongAuth）
+
+停服后，将 `mods/自选模组/【服务器】[龙之登录] loongauth-1.1.0.jar` 移入 `mods/`。只需服务端安装，离线服默认启用，开启正版验证的服务器默认跳过。玩家首次进入用 `/reg <密码> <确认密码>` 注册，以后用 `/l <密码>` 登录。
+
+**从 AuthShield 换装时，两个模组不能同时加载，旧密码不会自动导入。** 先停服并备份世界、权限配置和旧账号库，移除 AuthShield。限制外部连接后启动一次，在 `config/loongauth/config.toml` 的 `[registration]` 下设置 `mode = "INVITE"`，在控制台执行 `loongauth reload`。核对玩家身份后按原名发放邀请码，避免旧名被抢注。具体步骤见[自选模组说明](mods/自选模组/README.txt)。
 
 ## 使用方式
 
